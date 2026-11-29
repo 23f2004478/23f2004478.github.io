@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-11-29T13:11:42Z",
+  "as_of": "2026-11-29T19:11:42Z",
   "window": {
     "start": "2026-09-13",
-    "end": "2026-11-29",
-    "days": 78
+    "end": "2026-11-30",
+    "days": 79
   },
   "categories": [
     "fresh_input",
@@ -12,39 +12,39 @@
     "output"
   ],
   "components": {
-    "fresh_input": 990566725,
-    "cached_read": 27165423985,
-    "cache_write": 687452667,
-    "output": 158401065,
+    "fresh_input": 991223236,
+    "cached_read": 27428950677,
+    "cache_write": 693944359,
+    "output": 159923554,
     "reasoning": 4354333
   },
-  "total": 29001844442,
-  "input_total": 28843443377,
-  "cache_hit_rate": 0.9418,
+  "total": 29274041826,
+  "input_total": 29114118272,
+  "cache_hit_rate": 0.9421,
   "output_share": 0.0055,
-  "calls": 227714,
+  "calls": 229180,
   "by_source": [
     {
       "id": "ninerouter",
       "label": "9router proxy",
       "api_style": "openai",
       "carries": "Gemini Flash, Claude Sonnet and a few other models over an OpenAI style API",
-      "calls": 128168,
+      "calls": 128313,
       "components": {
-        "fresh_input": 988873323,
-        "cached_read": 8623020414,
+        "fresh_input": 989527118,
+        "cached_read": 8632407666,
         "cache_write": 0,
-        "output": 54442505,
+        "output": 54526462,
         "reasoning": 0
       },
-      "total": 9666336242,
-      "cache_hit_rate": 0.8971,
+      "total": 9676461246,
+      "cache_hit_rate": 0.8972,
       "reports": {
         "cache_write": false,
         "reasoning": false,
         "list_cost": true
       },
-      "list_cost_usd": 3404.8
+      "list_cost_usd": 3407.93
     },
     {
       "id": "hermes",
@@ -73,15 +73,15 @@
       "label": "Claude Code",
       "api_style": "anthropic",
       "carries": "the CLI, read from its own transcripts",
-      "calls": 79224,
+      "calls": 80545,
       "components": {
-        "fresh_input": 168278,
-        "cached_read": 15511827507,
-        "cache_write": 373542077,
-        "output": 79185567,
+        "fresh_input": 170994,
+        "cached_read": 15765966947,
+        "cache_write": 380033769,
+        "output": 80624099,
         "reasoning": 0
       },
-      "total": 15964723429,
+      "total": 16226795809,
       "cache_hit_rate": 0.9765,
       "reports": {
         "cache_write": true,
@@ -99,17 +99,17 @@
         "hermes",
         "ninerouter"
       ],
-      "calls": 54173,
+      "calls": 54737,
       "components": {
-        "fresh_input": 2299081,
-        "cached_read": 10739658912,
-        "cache_write": 363936638,
-        "output": 59011226,
+        "fresh_input": 2300269,
+        "cached_read": 10854426932,
+        "cache_write": 366056999,
+        "output": 59529293,
         "reasoning": 3006208
       },
-      "total": 11164905857,
-      "share": 0.385,
-      "cache_hit_rate": 0.967,
+      "total": 11282313493,
+      "share": 0.3854,
+      "cache_hit_rate": 0.9672,
       "reports": {
         "cache_write": false,
         "reasoning": false,
@@ -122,23 +122,23 @@
       "sources": [
         "ninerouter"
       ],
-      "calls": 120754,
+      "calls": 120887,
       "components": {
-        "fresh_input": 909982889,
-        "cached_read": 8218378849,
+        "fresh_input": 910560085,
+        "cached_read": 8227766101,
         "cache_write": 0,
-        "output": 51896210,
+        "output": 51970791,
         "reasoning": 0
       },
-      "total": 9180257948,
-      "share": 0.3165,
-      "cache_hit_rate": 0.9003,
+      "total": 9190296977,
+      "share": 0.3139,
+      "cache_hit_rate": 0.9004,
       "reports": {
         "cache_write": false,
         "reasoning": false,
         "list_cost": true
       },
-      "list_cost_usd": 3027.09
+      "list_cost_usd": 3029.93
     },
     {
       "family": "Claude Sonnet",
@@ -147,17 +147,17 @@
         "hermes",
         "ninerouter"
       ],
-      "calls": 47286,
+      "calls": 47930,
       "components": {
-        "fresh_input": 64549808,
-        "cached_read": 7407197663,
-        "cache_write": 300022506,
-        "output": 41662233,
+        "fresh_input": 64551110,
+        "cached_read": 7534893180,
+        "cache_write": 303486527,
+        "output": 42440402,
         "reasoning": 1348125
       },
-      "total": 7813432210,
-      "share": 0.2694,
-      "cache_hit_rate": 0.9531,
+      "total": 7945371219,
+      "share": 0.2714,
+      "cache_hit_rate": 0.9534,
       "reports": {
         "cache_write": false,
         "reasoning": false,
@@ -170,17 +170,17 @@
       "sources": [
         "claude_code"
       ],
-      "calls": 2491,
+      "calls": 2538,
       "components": {
-        "fresh_input": 7552,
-        "cached_read": 691706707,
-        "cache_write": 16845378,
-        "output": 3789060,
+        "fresh_input": 7646,
+        "cached_read": 698483721,
+        "cache_write": 17380237,
+        "output": 3880558,
         "reasoning": 0
       },
-      "total": 712348697,
+      "total": 719752162,
       "share": 0.0246,
-      "cache_hit_rate": 0.9762,
+      "cache_hit_rate": 0.9757,
       "reports": {
         "cache_write": true,
         "reasoning": false,
@@ -194,17 +194,17 @@
         "claude_code",
         "ninerouter"
       ],
-      "calls": 1696,
+      "calls": 1762,
       "components": {
-        "fresh_input": 3831400,
-        "cached_read": 82479984,
-        "cache_write": 6648145,
-        "output": 1574864,
+        "fresh_input": 3831532,
+        "cached_read": 87378873,
+        "cache_write": 7020596,
+        "output": 1625662,
         "reasoning": 0
       },
-      "total": 94534393,
-      "share": 0.0033,
-      "cache_hit_rate": 0.8873,
+      "total": 99856663,
+      "share": 0.0034,
+      "cache_hit_rate": 0.8895,
       "reports": {
         "cache_write": false,
         "reasoning": false,
@@ -217,23 +217,23 @@
       "sources": [
         "ninerouter"
       ],
-      "calls": 781,
+      "calls": 793,
       "components": {
-        "fresh_input": 6296666,
+        "fresh_input": 6373265,
         "cached_read": 22777086,
         "cache_write": 0,
-        "output": 317696,
+        "output": 327072,
         "reasoning": 0
       },
-      "total": 29391448,
+      "total": 29477423,
       "share": 0.001,
-      "cache_hit_rate": 0.7834,
+      "cache_hit_rate": 0.7814,
       "reports": {
         "cache_write": false,
         "reasoning": false,
         "list_cost": true
       },
-      "list_cost_usd": 27.19
+      "list_cost_usd": 27.47
     },
     {
       "family": "DeepSeek",
@@ -1343,34 +1343,47 @@
     },
     {
       "date": "2026-11-28",
-      "calls": 1911,
+      "calls": 2078,
       "components": {
-        "fresh_input": 4453524,
-        "cached_read": 250605752,
-        "cache_write": 6523100,
-        "output": 1564622,
+        "fresh_input": 4453862,
+        "cached_read": 280900167,
+        "cache_write": 7349686,
+        "output": 1809558,
         "reasoning": 0
       },
-      "total": 263146998,
+      "total": 294513273,
       "partial": false
     },
     {
       "date": "2026-11-29",
-      "calls": 148,
+      "calls": 1437,
       "components": {
-        "fresh_input": 607963,
-        "cached_read": 7838582,
-        "cache_write": 0,
-        "output": 30844,
+        "fresh_input": 1261010,
+        "cached_read": 239179865,
+        "cache_write": 5659096,
+        "output": 1297262,
         "reasoning": 0
       },
-      "total": 8477389,
+      "total": 247397233,
+      "partial": false
+    },
+    {
+      "date": "2026-11-30",
+      "calls": 10,
+      "components": {
+        "fresh_input": 3126,
+        "cached_read": 1890994,
+        "cache_write": 6010,
+        "output": 11135,
+        "reasoning": 0
+      },
+      "total": 1911265,
       "partial": true
     }
   ],
   "cost": {
-    "list_total_usd": 5150.81,
-    "proxy_list_usd": 3404.8,
+    "list_total_usd": 5153.94,
+    "proxy_list_usd": 3407.93,
     "direct_list_usd": 1746.01,
     "basis": "published per token list prices; proxy figure computed by 9router, direct figure estimated by Hermes; not invoices",
     "free_tier_statement": false
@@ -1378,7 +1391,7 @@
   "day_buckets": [
     0,
     79479977,
-    263146998,
+    258372966,
     515394075,
     2007395100
   ]

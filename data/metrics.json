@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "built_on": "2026-11-29",
-  "built_at": "2026-11-29T18:41:40+05:30",
+  "built_on": "2026-11-30",
+  "built_at": "2026-11-30T00:41:41+05:30",
   "timezone": "Asia/Kolkata",
-  "hours_total": 564.9,
+  "hours_total": 571.5,
   "hours_by_day": {
     "2026-09-13": 1.5,
     "2026-09-14": 0.5,
@@ -81,8 +81,9 @@
     "2026-11-25": 6.3,
     "2026-11-26": 7.0,
     "2026-11-27": 10.7,
-    "2026-11-28": 6.2,
-    "2026-11-29": 0.3
+    "2026-11-28": 6.9,
+    "2026-11-29": 6.1,
+    "2026-11-30": 0.1
   },
   "hours_levels": [
     0,
@@ -92,7 +93,7 @@
   ],
   "hours_top_day": "2026-10-12",
   "hours_top_day_value": 18.3,
-  "active_days": 76,
+  "active_days": 77,
   "hours_avg_active_day": 7.4,
   "tracking_start": "2026-09-13",
   "method": {
@@ -101,11 +102,11 @@
     "timezone": "Asia/Kolkata (IST)"
   },
   "tokens": {
-    "as_of": "2026-11-29T13:11:42Z",
+    "as_of": "2026-11-29T19:11:42Z",
     "window": {
       "start": "2026-09-13",
-      "end": "2026-11-29",
-      "days": 78
+      "end": "2026-11-30",
+      "days": 79
     },
     "categories": [
       "fresh_input",
@@ -114,39 +115,39 @@
       "output"
     ],
     "components": {
-      "fresh_input": 990566725,
-      "cached_read": 27165423985,
-      "cache_write": 687452667,
-      "output": 158401065,
+      "fresh_input": 991223236,
+      "cached_read": 27428950677,
+      "cache_write": 693944359,
+      "output": 159923554,
       "reasoning": 4354333
     },
-    "total": 29001844442,
-    "input_total": 28843443377,
-    "cache_hit_rate": 0.9418,
+    "total": 29274041826,
+    "input_total": 29114118272,
+    "cache_hit_rate": 0.9421,
     "output_share": 0.0055,
-    "calls": 227714,
+    "calls": 229180,
     "by_source": [
       {
         "id": "ninerouter",
         "label": "9router proxy",
         "api_style": "openai",
         "carries": "Gemini Flash, Claude Sonnet and a few other models over an OpenAI style API",
-        "calls": 128168,
+        "calls": 128313,
         "components": {
-          "fresh_input": 988873323,
-          "cached_read": 8623020414,
+          "fresh_input": 989527118,
+          "cached_read": 8632407666,
           "cache_write": 0,
-          "output": 54442505,
+          "output": 54526462,
           "reasoning": 0
         },
-        "total": 9666336242,
-        "cache_hit_rate": 0.8971,
+        "total": 9676461246,
+        "cache_hit_rate": 0.8972,
         "reports": {
           "cache_write": false,
           "reasoning": false,
           "list_cost": true
         },
-        "list_cost_usd": 3404.8
+        "list_cost_usd": 3407.93
       },
       {
         "id": "hermes",
@@ -175,15 +176,15 @@
         "label": "Claude Code",
         "api_style": "anthropic",
         "carries": "the CLI, read from its own transcripts",
-        "calls": 79224,
+        "calls": 80545,
         "components": {
-          "fresh_input": 168278,
-          "cached_read": 15511827507,
-          "cache_write": 373542077,
-          "output": 79185567,
+          "fresh_input": 170994,
+          "cached_read": 15765966947,
+          "cache_write": 380033769,
+          "output": 80624099,
           "reasoning": 0
         },
-        "total": 15964723429,
+        "total": 16226795809,
         "cache_hit_rate": 0.9765,
         "reports": {
           "cache_write": true,
@@ -201,17 +202,17 @@
           "hermes",
           "ninerouter"
         ],
-        "calls": 54173,
+        "calls": 54737,
         "components": {
-          "fresh_input": 2299081,
-          "cached_read": 10739658912,
-          "cache_write": 363936638,
-          "output": 59011226,
+          "fresh_input": 2300269,
+          "cached_read": 10854426932,
+          "cache_write": 366056999,
+          "output": 59529293,
           "reasoning": 3006208
         },
-        "total": 11164905857,
-        "share": 0.385,
-        "cache_hit_rate": 0.967,
+        "total": 11282313493,
+        "share": 0.3854,
+        "cache_hit_rate": 0.9672,
         "reports": {
           "cache_write": false,
           "reasoning": false,
@@ -224,23 +225,23 @@
         "sources": [
           "ninerouter"
         ],
-        "calls": 120754,
+        "calls": 120887,
         "components": {
-          "fresh_input": 909982889,
-          "cached_read": 8218378849,
+          "fresh_input": 910560085,
+          "cached_read": 8227766101,
           "cache_write": 0,
-          "output": 51896210,
+          "output": 51970791,
           "reasoning": 0
         },
-        "total": 9180257948,
-        "share": 0.3165,
-        "cache_hit_rate": 0.9003,
+        "total": 9190296977,
+        "share": 0.3139,
+        "cache_hit_rate": 0.9004,
         "reports": {
           "cache_write": false,
           "reasoning": false,
           "list_cost": true
         },
-        "list_cost_usd": 3027.09
+        "list_cost_usd": 3029.93
       },
       {
         "family": "Claude Sonnet",
@@ -249,17 +250,17 @@
           "hermes",
           "ninerouter"
         ],
-        "calls": 47286,
+        "calls": 47930,
         "components": {
-          "fresh_input": 64549808,
-          "cached_read": 7407197663,
-          "cache_write": 300022506,
-          "output": 41662233,
+          "fresh_input": 64551110,
+          "cached_read": 7534893180,
+          "cache_write": 303486527,
+          "output": 42440402,
           "reasoning": 1348125
         },
-        "total": 7813432210,
-        "share": 0.2694,
-        "cache_hit_rate": 0.9531,
+        "total": 7945371219,
+        "share": 0.2714,
+        "cache_hit_rate": 0.9534,
         "reports": {
           "cache_write": false,
           "reasoning": false,
@@ -272,17 +273,17 @@
         "sources": [
           "claude_code"
         ],
-        "calls": 2491,
+        "calls": 2538,
         "components": {
-          "fresh_input": 7552,
-          "cached_read": 691706707,
-          "cache_write": 16845378,
-          "output": 3789060,
+          "fresh_input": 7646,
+          "cached_read": 698483721,
+          "cache_write": 17380237,
+          "output": 3880558,
           "reasoning": 0
         },
-        "total": 712348697,
+        "total": 719752162,
         "share": 0.0246,
-        "cache_hit_rate": 0.9762,
+        "cache_hit_rate": 0.9757,
         "reports": {
           "cache_write": true,
           "reasoning": false,
@@ -296,17 +297,17 @@
           "claude_code",
           "ninerouter"
         ],
-        "calls": 1696,
+        "calls": 1762,
         "components": {
-          "fresh_input": 3831400,
-          "cached_read": 82479984,
-          "cache_write": 6648145,
-          "output": 1574864,
+          "fresh_input": 3831532,
+          "cached_read": 87378873,
+          "cache_write": 7020596,
+          "output": 1625662,
           "reasoning": 0
         },
-        "total": 94534393,
-        "share": 0.0033,
-        "cache_hit_rate": 0.8873,
+        "total": 99856663,
+        "share": 0.0034,
+        "cache_hit_rate": 0.8895,
         "reports": {
           "cache_write": false,
           "reasoning": false,
@@ -319,23 +320,23 @@
         "sources": [
           "ninerouter"
         ],
-        "calls": 781,
+        "calls": 793,
         "components": {
-          "fresh_input": 6296666,
+          "fresh_input": 6373265,
           "cached_read": 22777086,
           "cache_write": 0,
-          "output": 317696,
+          "output": 327072,
           "reasoning": 0
         },
-        "total": 29391448,
+        "total": 29477423,
         "share": 0.001,
-        "cache_hit_rate": 0.7834,
+        "cache_hit_rate": 0.7814,
         "reports": {
           "cache_write": false,
           "reasoning": false,
           "list_cost": true
         },
-        "list_cost_usd": 27.19
+        "list_cost_usd": 27.47
       },
       {
         "family": "DeepSeek",
@@ -1445,34 +1446,47 @@
       },
       {
         "date": "2026-11-28",
-        "calls": 1911,
+        "calls": 2078,
         "components": {
-          "fresh_input": 4453524,
-          "cached_read": 250605752,
-          "cache_write": 6523100,
-          "output": 1564622,
+          "fresh_input": 4453862,
+          "cached_read": 280900167,
+          "cache_write": 7349686,
+          "output": 1809558,
           "reasoning": 0
         },
-        "total": 263146998,
+        "total": 294513273,
         "partial": false
       },
       {
         "date": "2026-11-29",
-        "calls": 148,
+        "calls": 1437,
         "components": {
-          "fresh_input": 607963,
-          "cached_read": 7838582,
-          "cache_write": 0,
-          "output": 30844,
+          "fresh_input": 1261010,
+          "cached_read": 239179865,
+          "cache_write": 5659096,
+          "output": 1297262,
           "reasoning": 0
         },
-        "total": 8477389,
+        "total": 247397233,
+        "partial": false
+      },
+      {
+        "date": "2026-11-30",
+        "calls": 10,
+        "components": {
+          "fresh_input": 3126,
+          "cached_read": 1890994,
+          "cache_write": 6010,
+          "output": 11135,
+          "reasoning": 0
+        },
+        "total": 1911265,
         "partial": true
       }
     ],
     "cost": {
-      "list_total_usd": 5150.81,
-      "proxy_list_usd": 3404.8,
+      "list_total_usd": 5153.94,
+      "proxy_list_usd": 3407.93,
       "direct_list_usd": 1746.01,
       "basis": "published per token list prices; proxy figure computed by 9router, direct figure estimated by Hermes; not invoices",
       "free_tier_statement": false
@@ -1480,17 +1494,17 @@
     "day_buckets": [
       0,
       79479977,
-      263146998,
+      258372966,
       515394075,
       2007395100
     ]
   },
-  "tokens_total": 29001844442,
-  "tokens_cache_hit_rate": 0.9418,
+  "tokens_total": 29274041826,
+  "tokens_cache_hit_rate": 0.9421,
   "tokens_by_source": {
-    "9router_proxy": 9666336242,
+    "9router_proxy": 9676461246,
     "hermes_direct_claude": 3370784771,
-    "claude_code_cli": 15964723429
+    "claude_code_cli": 16226795809
   },
   "tokens_by_day": {
     "2026-09-13": 5058440,
@@ -1569,27 +1583,28 @@
     "2026-11-25": 74348072,
     "2026-11-26": 400112189,
     "2026-11-27": 1245728359,
-    "2026-11-28": 263146998,
-    "2026-11-29": 8477389
+    "2026-11-28": 294513273,
+    "2026-11-29": 247397233,
+    "2026-11-30": 1911265
   },
   "tokens_levels": [
     0,
     79479977,
-    263146998,
+    258372966,
     515394075
   ],
   "tokens_top_day": "2026-10-30",
   "tokens_top_day_value": 2007395100,
   "model_share": {
-    "gemini": 31.6,
+    "gemini": 31.4,
     "opus": 38.5,
-    "sonnet": 26.9,
+    "sonnet": 27.1,
     "basis": "hermes_tracked"
   },
   "model_split_pct": {
-    "Gemini Flash": 31.6,
+    "Gemini Flash": 31.4,
     "Claude Opus": 38.5,
-    "Claude Sonnet": 26.9
+    "Claude Sonnet": 27.1
   },
   "model_split_label": "share of total logged tokens",
   "agents_total": 9,
@@ -1641,16 +1656,16 @@
   "jobs_enabled": 58,
   "jobs_recurring": 58,
   "messages": {
-    "total_dedup": 647078,
-    "agent_replies": 239601,
-    "tool_results": 242292,
-    "human": 165185
+    "total_dedup": 649094,
+    "agent_replies": 239729,
+    "tool_results": 242419,
+    "human": 166946
   },
   "leverage_ratio": 1,
   "jev": {
-    "verdicts_total": 303892,
-    "score_calls": 160025,
-    "choice_calls": 143867,
+    "verdicts_total": 303896,
+    "score_calls": 160027,
+    "choice_calls": 143869,
     "types": 37,
     "active_days": 67,
     "typical_day": 4382,
@@ -1730,10 +1745,10 @@
       "2026-11-26": 27,
       "2026-11-27": 36,
       "2026-11-28": 114,
-      "2026-11-29": 25
+      "2026-11-29": 29
     },
     "by_source": {
-      "private": 273988,
+      "private": 273992,
       "research": 25891,
       "other": 4013
     },
@@ -1751,13 +1766,13 @@
     "bench_ft_high": 91
   },
   "jev_spend": {
-    "calls": 103738,
-    "input_tokens": 62752928,
-    "output_tokens": 11535498,
-    "total_tokens": 74288426,
-    "est_usd": 2.635623,
+    "calls": 103740,
+    "input_tokens": 62754114,
+    "output_tokens": 11535722,
+    "total_tokens": 74289836,
+    "est_usd": 2.635673,
     "since": "2026-10-07",
-    "per_day_usd": 0.0493,
+    "per_day_usd": 0.0492,
     "tokens_per_call": 716,
     "daily": {
       "2026-10-07": {
@@ -2079,17 +2094,17 @@
         "total_tokens": 9124
       },
       "2026-11-29": {
-        "calls": 7,
-        "input_tokens": 4121,
-        "output_tokens": 785,
-        "total_tokens": 4906
+        "calls": 9,
+        "input_tokens": 5307,
+        "output_tokens": 1009,
+        "total_tokens": 6316
       }
     }
   },
   "tokens_saving": {
     "jobs_enabled": 58,
     "jobs_no_agent": 57,
-    "compressed_sessions": 730
+    "compressed_sessions": 732
   },
   "harnesses": [
     {
@@ -2097,37 +2112,37 @@
       "label": "Hermes",
       "carries": "the agent: chat, cron and kanban workers across every profile",
       "components": {
-        "fresh_input": 990398447,
-        "cached_read": 11653596478,
+        "fresh_input": 991052242,
+        "cached_read": 11662983730,
         "cache_write": 313910590,
-        "output": 79215498
+        "output": 79299455
       },
-      "total": 13037121013,
-      "calls": 148490,
+      "total": 13047246017,
+      "calls": 148635,
       "efficiency": {
-        "cache_hit_rate": 0.8993,
+        "cache_hit_rate": 0.8994,
         "cache_write_share": 0.0242,
         "output_share": 0.0061,
-        "tokens_per_call": 87798,
-        "output_per_call": 533,
-        "fresh_input_per_call": 6670,
-        "tokens_per_completed": 3108517,
+        "tokens_per_call": 87780,
+        "output_per_call": 534,
+        "fresh_input_per_call": 6668,
+        "tokens_per_completed": 3107227,
         "completed_unit": "kanban task or cron run"
       },
-      "active_hours": 286.3,
+      "active_hours": 286.7,
       "active_days": 64,
       "tasks": {
         "kanban_done": 605,
         "kanban_total": 733,
         "kanban_run_failures": 196,
-        "cron_runs_completed": 3589,
-        "cron_runs_failed": 1340,
+        "cron_runs_completed": 3594,
+        "cron_runs_failed": 1342,
         "cron_success_rate": 0.7281,
-        "sessions": 2578,
-        "tool_calls": 107419
+        "sessions": 2581,
+        "tool_calls": 107562
       },
       "tasks_note": "kanban tasks done plus cron runs completed, summed over every profile and board",
-      "completed": 4194,
+      "completed": 4199,
       "by_model": {
         "9router|claude-opus-5": {
           "model": "claude-opus-5",
@@ -2861,22 +2876,22 @@
           "via": "9router",
           "group": "Gemini Flash",
           "components": {
-            "fresh_input": 175671558,
+            "fresh_input": 175674902,
             "cached_read": 1655982989,
             "cache_write": 0,
-            "output": 9586249
+            "output": 9598372
           },
-          "total": 1841240796,
-          "calls": 19659,
+          "total": 1841256263,
+          "calls": 19661,
           "efficiency": {
             "cache_hit_rate": 0.9041,
             "cache_write_share": 0.0,
             "output_share": 0.0052,
-            "tokens_per_call": 93659,
+            "tokens_per_call": 93650,
             "output_per_call": 488,
-            "fresh_input_per_call": 8936
+            "fresh_input_per_call": 8935
           },
-          "cost_usd": 591.23,
+          "cost_usd": 591.32,
           "turns_completed": 0,
           "tool_calls": 0,
           "by_day": {
@@ -3257,9 +3272,23 @@
               0,
               90420,
               92
+            ],
+            "2026-11-29": [
+              1723,
+              0,
+              0,
+              3527,
+              1
+            ],
+            "2026-11-30": [
+              1621,
+              0,
+              0,
+              8596,
+              1
             ]
           },
-          "share": 0.1412
+          "share": 0.1411
         },
         "9router|gemini-3.7-flash-high": {
           "model": "gemini-3.7-flash-high",
@@ -3419,7 +3448,7 @@
               1062
             ]
           },
-          "share": 0.315
+          "share": 0.3147
         },
         "9router|gemini-3.6-flash-low": {
           "model": "gemini-3.6-flash-low",
@@ -3788,18 +3817,18 @@
           "via": "9router",
           "group": "Gemini Flash",
           "components": {
-            "fresh_input": 72077767,
+            "fresh_input": 72080722,
             "cached_read": 759950196,
             "cache_write": 0,
-            "output": 3230539
+            "output": 3230547
           },
-          "total": 835258502,
-          "calls": 25579,
+          "total": 835261465,
+          "calls": 25581,
           "efficiency": {
             "cache_hit_rate": 0.9134,
             "cache_write_share": 0.0,
             "output_share": 0.0039,
-            "tokens_per_call": 32654,
+            "tokens_per_call": 32652,
             "output_per_call": 126,
             "fresh_input_per_call": 2818
           },
@@ -4228,36 +4257,43 @@
               165
             ],
             "2026-11-29": [
-              19551,
+              21017,
               0,
               0,
-              503,
-              19
+              507,
+              20
+            ],
+            "2026-11-30": [
+              1489,
+              0,
+              0,
+              4,
+              1
             ]
           },
-          "share": 0.0641
+          "share": 0.064
         },
         "9router|gemini-3.8-flash-medium": {
           "model": "gemini-3.8-flash-medium",
           "via": "9router",
           "group": "Gemini Flash",
           "components": {
-            "fresh_input": 175662138,
-            "cached_read": 1765752907,
+            "fresh_input": 176233035,
+            "cached_read": 1775140159,
             "cache_write": 0,
-            "output": 12639329
+            "output": 12701779
           },
-          "total": 1954054374,
-          "calls": 25789,
+          "total": 1964074973,
+          "calls": 25918,
           "efficiency": {
-            "cache_hit_rate": 0.9095,
+            "cache_hit_rate": 0.9097,
             "cache_write_share": 0.0,
             "output_share": 0.0065,
-            "tokens_per_call": 75771,
+            "tokens_per_call": 75780,
             "output_per_call": 490,
-            "fresh_input_per_call": 6812
+            "fresh_input_per_call": 6800
           },
-          "cost_usd": 637.46,
+          "cost_usd": 640.2,
           "turns_completed": 0,
           "tool_calls": 0,
           "by_day": {
@@ -4626,14 +4662,14 @@
               354
             ],
             "2026-11-29": [
-              570788,
-              7838582,
+              1141685,
+              17225834,
               0,
-              29592,
-              125
+              92042,
+              254
             ]
           },
-          "share": 0.1499
+          "share": 0.1505
         },
         "9router|gemini-3.6-flash-high": {
           "model": "gemini-3.6-flash-high",
@@ -5436,22 +5472,22 @@
           "via": "9router",
           "group": "GPT",
           "components": {
-            "fresh_input": 2250207,
+            "fresh_input": 2326563,
             "cached_read": 1922432,
             "cache_write": 0,
-            "output": 116768
+            "output": 126130
           },
-          "total": 4289407,
-          "calls": 280,
+          "total": 4375125,
+          "calls": 291,
           "efficiency": {
-            "cache_hit_rate": 0.4607,
+            "cache_hit_rate": 0.4524,
             "cache_write_share": 0.0,
-            "output_share": 0.0272,
-            "tokens_per_call": 15319,
-            "output_per_call": 417,
-            "fresh_input_per_call": 8036
+            "output_share": 0.0288,
+            "tokens_per_call": 15035,
+            "output_per_call": 433,
+            "fresh_input_per_call": 7995
           },
-          "cost_usd": 9.2,
+          "cost_usd": 9.48,
           "turns_completed": 0,
           "tool_calls": 0,
           "by_day": {
@@ -5519,11 +5555,11 @@
               24
             ],
             "2026-11-29": [
-              17199,
+              93555,
               0,
               0,
-              735,
-              3
+              10097,
+              14
             ]
           },
           "share": 0.0003
@@ -8455,20 +8491,20 @@
           "via": "9router",
           "group": "GPT",
           "components": {
-            "fresh_input": 2373575,
+            "fresh_input": 2373818,
             "cached_read": 20854272,
             "cache_write": 0,
-            "output": 194327
+            "output": 194341
           },
-          "total": 23422174,
-          "calls": 368,
+          "total": 23422431,
+          "calls": 369,
           "efficiency": {
             "cache_hit_rate": 0.8978,
             "cache_write_share": 0.0,
             "output_share": 0.0083,
-            "tokens_per_call": 63647,
-            "output_per_call": 528,
-            "fresh_input_per_call": 6450
+            "tokens_per_call": 63475,
+            "output_per_call": 527,
+            "fresh_input_per_call": 6433
           },
           "cost_usd": 17.94,
           "turns_completed": 0,
@@ -8531,11 +8567,11 @@
               11
             ],
             "2026-11-29": [
-              425,
+              668,
               0,
               0,
-              14,
-              1
+              28,
+              2
             ]
           },
           "share": 0.0018
@@ -8855,7 +8891,7 @@
               17
             ]
           },
-          "share": 0.0667
+          "share": 0.0666
         },
         "direct|claude-sonnet-5-5": {
           "model": "claude-sonnet-5-5",
@@ -9119,7 +9155,7 @@
               22
             ]
           },
-          "share": 0.0785
+          "share": 0.0784
         },
         "direct|(unattributed)": {
           "model": "(unattributed)",
@@ -9145,7 +9181,7 @@
           "turns_completed": 0,
           "tool_calls": 0,
           "by_day": {},
-          "share": 0.1078
+          "share": 0.1077
         }
       },
       "by_day": {
@@ -9675,11 +9711,18 @@
           853
         ],
         "2026-11-29": [
-          607963,
-          7838582,
+          1258648,
+          17225834,
           0,
-          30844,
-          148
+          106201,
+          291
+        ],
+        "2026-11-30": [
+          3110,
+          0,
+          0,
+          8600,
+          2
         ]
       },
       "day_fields": [
@@ -11035,58 +11078,58 @@
       "label": "Claude Code (Mac)",
       "carries": "the CLI on the MacBook, mirrored without any prompt text",
       "components": {
-        "fresh_input": 164360,
-        "cached_read": 15370883729,
-        "cache_write": 366596484,
-        "output": 77235244
+        "fresh_input": 167076,
+        "cached_read": 15625023169,
+        "cache_write": 373088176,
+        "output": 78673776
       },
-      "total": 15814879817,
-      "calls": 77244,
+      "total": 16076952197,
+      "calls": 78565,
       "efficiency": {
         "cache_hit_rate": 0.9767,
         "cache_write_share": 0.0233,
         "output_share": 0.0049,
-        "tokens_per_call": 204739,
-        "output_per_call": 1000,
+        "tokens_per_call": 204632,
+        "output_per_call": 1001,
         "fresh_input_per_call": 2,
-        "tokens_per_completed": 4181618,
+        "tokens_per_completed": 4185616,
         "completed_unit": "completed turn"
       },
-      "active_hours": 184.0,
-      "active_days": 52,
+      "active_hours": 188.7,
+      "active_days": 54,
       "tasks": {
-        "sessions": 183,
-        "prompts": 11737,
-        "turns_completed": 3782,
-        "tool_calls": 20471,
+        "sessions": 184,
+        "prompts": 11866,
+        "turns_completed": 3841,
+        "tool_calls": 20795,
         "tool_calls_per_turn": 5.41
       },
       "tasks_note": "assistant turns that ended normally (stop_reason end_turn)",
-      "completed": 3782,
+      "completed": 3841,
       "by_model": {
         "claude-code|claude-sonnet-5-5": {
           "model": "claude-sonnet-5-5",
           "via": "claude-code",
           "group": "Claude Sonnet",
           "components": {
-            "fresh_input": 72321,
-            "cached_read": 6055330582,
-            "cache_write": 177059746,
-            "output": 34288172
+            "fresh_input": 73623,
+            "cached_read": 6183026099,
+            "cache_write": 180523767,
+            "output": 35066341
           },
-          "total": 6266750821,
-          "calls": 34445,
+          "total": 6398689830,
+          "calls": 35089,
           "efficiency": {
             "cache_hit_rate": 0.9716,
             "cache_write_share": 0.0284,
             "output_share": 0.0055,
-            "tokens_per_call": 181935,
-            "output_per_call": 995,
+            "tokens_per_call": 182356,
+            "output_per_call": 999,
             "fresh_input_per_call": 2
           },
           "cost_usd": 0.0,
-          "turns_completed": 1733,
-          "tool_calls": 9424,
+          "turns_completed": 1756,
+          "tool_calls": 9571,
           "by_day": {
             "2026-10-13": [
               504,
@@ -11313,38 +11356,45 @@
               3783
             ],
             "2026-11-28": [
-              1348,
-              143024887,
-              4681027,
-              837752,
-              645
+              1504,
+              152682684,
+              5049838,
+              917792,
+              723
+            ],
+            "2026-11-29": [
+              1146,
+              118037720,
+              3095210,
+              698129,
+              566
             ]
           },
-          "share": 0.3963
+          "share": 0.398
         },
         "claude-code|claude-opus-5-5": {
           "model": "claude-opus-5-5",
           "via": "claude-code",
           "group": "Claude Opus",
           "components": {
-            "fresh_input": 78414,
-            "cached_read": 8325523571,
-            "cache_write": 154713040,
-            "output": 36621259
+            "fresh_input": 79602,
+            "cached_read": 8440291591,
+            "cache_write": 156833401,
+            "output": 37139326
           },
-          "total": 8516936284,
-          "calls": 37174,
+          "total": 8634343920,
+          "calls": 37738,
           "efficiency": {
             "cache_hit_rate": 0.9817,
             "cache_write_share": 0.0182,
             "output_share": 0.0043,
-            "tokens_per_call": 229110,
-            "output_per_call": 985,
+            "tokens_per_call": 228797,
+            "output_per_call": 984,
             "fresh_input_per_call": 2
           },
           "cost_usd": 0.0,
-          "turns_completed": 1721,
-          "tool_calls": 10256,
+          "turns_completed": 1757,
+          "tool_calls": 10405,
           "by_day": {
             "2026-09-24": [
               282,
@@ -11606,38 +11656,52 @@
               2761
             ],
             "2026-11-28": [
-              842,
-              62657470,
-              1661874,
-              407876,
-              400
+              1024,
+              83294088,
+              2119649,
+              572772,
+              489
+            ],
+            "2026-11-29": [
+              990,
+              92240408,
+              1656576,
+              350636,
+              467
+            ],
+            "2026-11-30": [
+              16,
+              1890994,
+              6010,
+              2535,
+              8
             ]
           },
-          "share": 0.5385
+          "share": 0.5371
         },
         "claude-code|claude-fable-5-2": {
           "model": "claude-fable-5-2",
           "via": "claude-code",
           "group": "Claude Fable",
           "components": {
-            "fresh_input": 5171,
-            "cached_read": 680289783,
-            "cache_write": 14986052,
-            "output": 3400155
+            "fresh_input": 5265,
+            "cached_read": 687066797,
+            "cache_write": 15520911,
+            "output": 3491653
           },
-          "total": 698681161,
-          "calls": 2382,
+          "total": 706084626,
+          "calls": 2429,
           "efficiency": {
-            "cache_hit_rate": 0.9784,
-            "cache_write_share": 0.0216,
+            "cache_hit_rate": 0.9779,
+            "cache_write_share": 0.0221,
             "output_share": 0.0049,
-            "tokens_per_call": 293317,
-            "output_per_call": 1427,
+            "tokens_per_call": 290689,
+            "output_per_call": 1437,
             "fresh_input_per_call": 2
           },
           "cost_usd": 0.0,
           "turns_completed": 237,
-          "tool_calls": 414,
+          "tool_calls": 425,
           "by_day": {
             "2026-11-12": [
               10,
@@ -11743,9 +11807,16 @@
               180199,
               45707,
               13
+            ],
+            "2026-11-29": [
+              94,
+              6777014,
+              534859,
+              91498,
+              47
             ]
           },
-          "share": 0.0442
+          "share": 0.0439
         },
         "claude-code|<synthetic>": {
           "model": "<synthetic>",
@@ -11926,24 +11997,24 @@
           "via": "claude-code",
           "group": "Claude Haiku",
           "components": {
-            "fresh_input": 1758,
-            "cached_read": 78611935,
-            "cache_write": 6283464,
-            "output": 1416249
+            "fresh_input": 1890,
+            "cached_read": 83510824,
+            "cache_write": 6655915,
+            "output": 1467047
           },
-          "total": 86313406,
-          "calls": 857,
+          "total": 91635676,
+          "calls": 923,
           "efficiency": {
-            "cache_hit_rate": 0.926,
-            "cache_write_share": 0.074,
-            "output_share": 0.0164,
-            "tokens_per_call": 100716,
-            "output_per_call": 1653,
+            "cache_hit_rate": 0.9262,
+            "cache_write_share": 0.0738,
+            "output_share": 0.016,
+            "tokens_per_call": 99280,
+            "output_per_call": 1589,
             "fresh_input_per_call": 2
           },
           "cost_usd": 0.0,
           "turns_completed": 8,
-          "tool_calls": 145,
+          "tool_calls": 162,
           "by_day": {
             "2026-10-30": [
               6,
@@ -12028,9 +12099,16 @@
               1488689,
               292219,
               196
+            ],
+            "2026-11-29": [
+              132,
+              4898889,
+              372451,
+              50798,
+              66
             ]
           },
-          "share": 0.0055
+          "share": 0.0057
         },
         "claude-code|claude-opus-5": {
           "model": "claude-opus-5",
@@ -12134,7 +12212,7 @@
               8
             ]
           },
-          "share": 0.0147
+          "share": 0.0145
         },
         "claude-code|claude-fable-5-1": {
           "model": "claude-fable-5-1",
@@ -12592,11 +12670,25 @@
           6861
         ],
         "2026-11-28": [
-          2218,
-          207176961,
-          6523100,
-          1291335,
-          1058
+          2556,
+          237471376,
+          7349686,
+          1536271,
+          1225
+        ],
+        "2026-11-29": [
+          2362,
+          221954031,
+          5659096,
+          1191061,
+          1146
+        ],
+        "2026-11-30": [
+          16,
+          1890994,
+          6010,
+          2535,
+          8
         ]
       },
       "day_fields": [
