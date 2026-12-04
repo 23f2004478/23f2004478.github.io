@@ -813,7 +813,7 @@ Date Tokens
 1 Dec 2026 161.8 M
 2 Dec 2026 154.7 M
 3 Dec 2026 42.0 M
-4 Dec 2026 1.3 M
+4 Dec 2026 1.4 M
 Where the tokens went, by model.
 Model Family Share
 Gemini Flash 72.5%
@@ -908,7 +908,7 @@ Most choices my agents make are narrow: is this headline relevant, which categor
 System 1 vs System 2: System 1 is fast, cheap judgment that answers one narrow question in under a second; System 2 is slow, expensive reasoning that I save for work that needs it.
 ## What this layer does
 The typed decision model returns one of two typed answers: a choice among options I list, or a calibrated score between 0 and 1. It does not write text and it does not chat. If it cannot answer, the call falls back to its previous route, so no decision is lost.
-304,994
+304,999
 Total decisions
 37
 Decision types
@@ -991,7 +991,7 @@ Date Decisions
 1 Dec 2026 72
 2 Dec 2026 45
 3 Dec 2026 454
-4 Dec 2026 3
+4 Dec 2026 8
 Source: verdict log on my server, read at build time.
 ## How fast, how often it falls back
 Measure Value
@@ -999,7 +999,7 @@ Median answer time (p50) 301.8794059753418 ms
 95th percentile (p95) 473 ms
 99th percentile (p99) 803 ms
 Handed to fallback route 110 (0.04%)
-Score calls / choice calls 161,035 / 143,959
+Score calls / choice calls 161,038 / 143,961
 Fallback means the typed model did not return a usable verdict and the call site used its backup route. It measures availability, not correctness. I do not have a labelled truth set for these decisions, so I do not report an accuracy figure for my own data.
 ## What it replaced
 Status Call sites
@@ -1011,14 +1011,14 @@ Rejected after review 1
 A call site is one place in my code that asks for a decision. One site can ask more than one type of question. These are counts of call sites, not measured before-and-after savings.
 ## Where the decisions come from
 Decision family Decisions Share Previous route
-A private work workflow 274,172 90% Chat model call
+A private work workflow 274,176 90% Chat model call
 Research headline relevance 25,891 8% Chat model call
-Everything else (memory curation, email category, next action, model tier choice) 4,931 1.6% Chat model call or fixed rule
+Everything else (memory curation, email category, next action, model tier choice) 4,932 1.6% Chat model call or fixed rule
 About three quarters of all decisions come from one private workflow in my work. I report its volume and nothing else about it.
 ## What it costs
-On a measured sample of 103,830 calls since 7 Oct 2026, the typed decision layer processed 62,807,324 input tokens and 11,545,804 output tokens (74,353,128 total tokens, about 716 tokens per call) and cost $2.6379, an average of about $0.0457 per day.
+On a measured sample of 103,832 calls since 7 Oct 2026, the typed decision layer processed 62,808,494 input tokens and 11,546,030 output tokens (74,354,524 total tokens, about 716 tokens per call) and cost $2.6380, an average of about $0.0453 per day.
 Output tokens are free on this service; list price was $0.042 per million input tokens.
-Earlier verdicts in the log are not metered for tokens. Because I do not record the tokens a chat model would have used for each decision, I do not publish an estimated reduction figure. The measured fact is narrower: 304,994 decisions were handled by this layer instead of calling a chat model.
+Earlier verdicts in the log are not metered for tokens. Because I do not record the tokens a chat model would have used for each decision, I do not publish an estimated reduction figure. The measured fact is narrower: 304,999 decisions were handled by this layer instead of calling a chat model.
 ## Where I never use it
 A typed model is probabilistic, so I exclude it by file from anything irreversible or trust critical. It never decides:
 Sending email or messages
@@ -1034,7 +1034,7 @@ The current service runs on limited credit, so I am testing a free and local typ
 Decisions that matter stay deterministic or come to me because a cheap wrong answer that cannot be undone is not cheap.
 How typed decisions fit into my broader cost strategy is documented in the savings ladder on Model routing and tiered compute
 ## Method note
-Decision counts, latency percentiles, fallback counts, and call site numbers are read from the verdict log and decision registry at build time and refreshed every 6 hours. Test rows (identifiers starting with smoke, test, or probe) are excluded before counting. Times are wall-clock per call as logged by my client, including network latency. Fallback measures availability when the model returned no usable answer, not correctness against ground truth. Token and spend counts are from the meter started on 7 Oct 2026 (103,830 calls); earlier calls were not token-metered. Jev runs through its own service rather than the model gateway, so none of these calls appear in the Token ledger.
+Decision counts, latency percentiles, fallback counts, and call site numbers are read from the verdict log and decision registry at build time and refreshed every 6 hours. Test rows (identifiers starting with smoke, test, or probe) are excluded before counting. Times are wall-clock per call as logged by my client, including network latency. Fallback measures availability when the model returned no usable answer, not correctness against ground truth. Token and spend counts are from the meter started on 7 Oct 2026 (103,832 calls); earlier calls were not token-metered. Jev runs through its own service rather than the model gateway, so none of these calls appear in the Token ledger.
 
 
 # How my agents remember: five layers of memory I can read and edit
@@ -1306,20 +1306,20 @@ Source: https://krishnendu.me/work/usage/
 
 ## Token ledger
 Every token my agents read, cached, and generated across 9router, Hermes direct Claude, and Claude Code transcripts.
-Last probed: 2026-12-04T01:11:59Z · Tracking window: 2026-09-13 to 2026-12-04 ( 83 days). The window starts on 2026-09-13, the first day any source logged tokens.
+Last probed: 2026-12-04T07:12:26Z · Tracking window: 2026-09-13 to 2026-12-04 ( 83 days). The window starts on 2026-09-13, the first day any source logged tokens.
 30.25 B
 Total tokens across 3 sources
 94.3%
 Prompt cache hit rate
 164.9 M
-Generated output (0.54%)
-$5,236.28
+Generated output (0.55%)
+$5,236.42
 List price equivalent (USD)
 ## Where the tokens went
 Fresh input 1.02 B 3.4%
 Cached read 28.36 B 93.7%
 Cache write 709.1 M 2.3%
-Output 164.9 M 0.54%
+Output 164.9 M 0.55%
 Each token is counted once. Cached reads are tokens the model read again from a stored prefix instead of from scratch. Cache writes are tokens the model read and also stored for reuse. Output is everything a model generated; reasoning sits inside output and is not a fifth slice. The output segment is drawn at a minimum width so it stays visible.
 Token volume by component
 Component
@@ -1327,7 +1327,7 @@ Tokens
 Share of total
 Description
 Fresh input
-1,018,423,753
+1,018,442,939
 3.37%
 Tokens sent to models without a provider cache hit
 Cache read
@@ -1339,11 +1339,11 @@ Cache creation
 2.34%
 Tokens written to Anthropic prompt cache for 5-minute reuse
 Output
-164,857,173
-0.54%
+164,860,886
+0.55%
 Generated completion tokens (includes 4,354,333 reasoning tokens on supported models)
 Total
-30,249,621,397
+30,249,644,296
 100.00%
 Exact integer sum across all four components
 ## By source (how each logger counts)
@@ -1361,14 +1361,14 @@ Cache hit rate
 List price (USD)
 9router proxy
 Gemini Flash, Claude Sonnet and a few other models over an OpenAI style API
-131,787
-1,016,718,853
+131,795
+1,016,738,039
 8,831,304,938
 0
-56,193,245
-9,904,217,036
+56,196,958
+9,904,239,935
 89.7%
-$3,490.27
+$3,490.41
 Hermes direct
 my runtime calling Claude directly on a subscription
 23,496
@@ -1391,14 +1391,14 @@ the CLI, read from its own transcripts
 n/r
 Total
 All three telemetry streams combined
-236,835
-1,018,423,753
+236,843
+1,018,442,939
 28,357,282,281
 709,058,190
-164,857,173
-30,249,621,397
+164,860,886
+30,249,644,296
 94.3%
-$5,236.28
+$5,236.42
 Pricing note: Direct Claude calls run on a flat subscription. The dollar figures shown represent published list prices for equivalent token volumes, not invoices.
 ## By model family
 Which family gets which kind of work is explained on the routing page . The split it produced:
@@ -1460,14 +1460,14 @@ claude_code
 n/r
 Other
 claude_code, ninerouter
-1,989
-18,680,133
+1,997
+18,699,319
 92,198,009
 n/r
-1,199,235
-112,077,377
+1,202,948
+112,100,276
 0.37%
-83.2%
+83.1%
 n/r
 Claude Haiku
 claude_code, ninerouter
@@ -1537,15 +1537,15 @@ n/r
 $1.85
 Total
 All model families combined
-236,835
-1,018,423,753
+236,843
+1,018,442,939
 28,357,282,281
 709,058,190
-164,857,173
-30,249,621,397
+164,860,886
+30,249,644,296
 100.00%
 94.3%
-$5,236.28
+$5,236.42
 Values marked n/r indicate metrics not reported by that model provider's telemetry API.
 ## Daily volume (contribution grid)
 Daily token volume across all models and sources. Peak day recorded 2.01 B tokens on 30 Oct 2026.
@@ -1663,14 +1663,14 @@ Thu 3 Dec
 425,475
 701
 Fri 4 Dec (partial)
-1,332,082
-111,157
+1,354,981
+130,343
 1,183,718
 0
-37,207
-23
+40,920
+31
 ## List price vs subscription
-At published list prices this volume comes to about $5,236.28 USD: $3,490.27 for proxied calls as computed by the proxy, and $1,746.01 as estimated by my runtime for direct Claude calls. I did not pay that figure. The direct Claude calls run on a flat subscription. I do not publish my bill, so read the list price as the honest upper bound and the subscription as the reason a personal system at this volume is affordable.
+At published list prices this volume comes to about $5,236.42 USD: $3,490.41 for proxied calls as computed by the proxy, and $1,746.01 as estimated by my runtime for direct Claude calls. I did not pay that figure. The direct Claude calls run on a flat subscription. I do not publish my bill, so read the list price as the honest upper bound and the subscription as the reason a personal system at this volume is affordable.
 ## Why the cache rate matters
 An agent resends its system prompt, its tools and the conversation so far on every call. Without a prompt cache, every one of those tokens is read fresh at full price and full latency. A hit rate near 94.3% means almost all of that context was served from a stored prefix. It is the single number that decides whether a long running agent is affordable, and it is a design outcome, not luck: stable prompt prefixes, tool definitions that do not change between calls, and context that grows by appending rather than rewriting.
 ## What this tells you
