@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-10T13:12:18Z",
+  "as_of": "2026-12-10T19:12:13Z",
   "window": {
     "start": "2026-09-13",
-    "end": "2026-12-10",
-    "days": 89
+    "end": "2026-12-11",
+    "days": 90
   },
   "categories": [
     "fresh_input",
@@ -12,39 +12,39 @@
     "output"
   ],
   "components": {
-    "fresh_input": 1030825294,
+    "fresh_input": 1030832218,
     "cached_read": 30005491284,
     "cache_write": 748680179,
-    "output": 175045067,
+    "output": 175045377,
     "reasoning": 4354333
   },
-  "total": 31960041824,
-  "input_total": 31784996757,
+  "total": 31960049058,
+  "input_total": 31785003681,
   "cache_hit_rate": 0.944,
   "output_share": 0.0055,
-  "calls": 247988,
+  "calls": 247991,
   "by_source": [
     {
       "id": "ninerouter",
       "label": "9router proxy",
       "api_style": "openai",
       "carries": "Gemini Flash, Claude Sonnet and a few other models over an OpenAI style API",
-      "calls": 133188,
+      "calls": 133191,
       "components": {
-        "fresh_input": 1029100130,
+        "fresh_input": 1029107054,
         "cached_read": 8906488622,
         "cache_write": 0,
-        "output": 57199008,
+        "output": 57199318,
         "reasoning": 0
       },
-      "total": 9992787760,
+      "total": 9992794994,
       "cache_hit_rate": 0.8964,
       "reports": {
         "cache_write": false,
         "reasoning": false,
         "list_cost": true
       },
-      "list_cost_usd": 3524.86
+      "list_cost_usd": 3525.05
     },
     {
       "id": "hermes",
@@ -194,15 +194,15 @@
         "claude_code",
         "ninerouter"
       ],
-      "calls": 3378,
+      "calls": 3381,
       "components": {
-        "fresh_input": 31059100,
+        "fresh_input": 31066024,
         "cached_read": 167381693,
         "cache_write": 0,
-        "output": 2204978,
+        "output": 2205288,
         "reasoning": 0
       },
-      "total": 200645771,
+      "total": 200653005,
       "share": 0.0063,
       "cache_hit_rate": 0.8435,
       "reports": {
@@ -210,7 +210,7 @@
         "reasoning": false,
         "list_cost": false
       },
-      "list_cost_usd": 82.48
+      "list_cost_usd": 82.67
     },
     {
       "family": "Claude Haiku",
@@ -1499,21 +1499,34 @@
     },
     {
       "date": "2026-12-10",
-      "calls": 314,
+      "calls": 317,
       "components": {
-        "fresh_input": 2622981,
+        "fresh_input": 2629905,
         "cached_read": 21852427,
         "cache_write": 59840,
-        "output": 261393,
+        "output": 261703,
         "reasoning": 0
       },
-      "total": 24796641,
+      "total": 24803875,
+      "partial": false
+    },
+    {
+      "date": "2026-12-11",
+      "calls": 0,
+      "components": {
+        "fresh_input": 0,
+        "cached_read": 0,
+        "cache_write": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "total": 0,
       "partial": true
     }
   ],
   "cost": {
-    "list_total_usd": 5270.87,
-    "proxy_list_usd": 3524.86,
+    "list_total_usd": 5271.06,
+    "proxy_list_usd": 3525.05,
     "direct_list_usd": 1746.01,
     "basis": "published per token list prices; proxy figure computed by 9router, direct figure estimated by Hermes; not invoices",
     "free_tier_statement": false
