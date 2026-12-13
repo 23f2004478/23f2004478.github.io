@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "built_on": "2026-12-13",
-  "built_at": "2026-12-13T18:42:10+05:30",
+  "built_on": "2026-12-14",
+  "built_at": "2026-12-14T00:42:08+05:30",
   "timezone": "Asia/Kolkata",
   "hours_total": 621.0,
   "hours_by_day": {
@@ -96,7 +96,8 @@
     "2026-12-10": 0.9,
     "2026-12-11": 0.0,
     "2026-12-12": 0.1,
-    "2026-12-13": 0.8
+    "2026-12-13": 0.8,
+    "2026-12-14": 0.0
   },
   "hours_levels": [
     0,
@@ -115,11 +116,11 @@
     "timezone": "Asia/Kolkata (IST)"
   },
   "tokens": {
-    "as_of": "2026-12-13T13:12:12Z",
+    "as_of": "2026-12-13T19:12:10Z",
     "window": {
       "start": "2026-09-13",
-      "end": "2026-12-13",
-      "days": 92
+      "end": "2026-12-14",
+      "days": 93
     },
     "categories": [
       "fresh_input",
@@ -128,39 +129,39 @@
       "output"
     ],
     "components": {
-      "fresh_input": 1032076419,
+      "fresh_input": 1032094457,
       "cached_read": 30022146895,
       "cache_write": 748680179,
-      "output": 175171914,
+      "output": 175192366,
       "reasoning": 4354333
     },
-    "total": 31978075407,
-    "input_total": 31802903493,
+    "total": 31978113897,
+    "input_total": 31802921531,
     "cache_hit_rate": 0.944,
     "output_share": 0.0055,
-    "calls": 248175,
+    "calls": 248182,
     "by_source": [
       {
         "id": "ninerouter",
         "label": "9router proxy",
         "api_style": "openai",
         "carries": "Gemini Flash, Claude Sonnet and a few other models over an OpenAI style API",
-        "calls": 133375,
+        "calls": 133382,
         "components": {
-          "fresh_input": 1030351255,
+          "fresh_input": 1030369293,
           "cached_read": 8923144233,
           "cache_write": 0,
-          "output": 57325855,
+          "output": 57346307,
           "reasoning": 0
         },
-        "total": 10010821343,
+        "total": 10010859833,
         "cache_hit_rate": 0.8965,
         "reports": {
           "cache_write": false,
           "reasoning": false,
           "list_cost": true
         },
-        "list_cost_usd": 3529.46
+        "list_cost_usd": 3529.69
       },
       {
         "id": "hermes",
@@ -310,23 +311,23 @@
           "claude_code",
           "ninerouter"
         ],
-        "calls": 3558,
+        "calls": 3565,
         "components": {
-          "fresh_input": 32310162,
+          "fresh_input": 32328200,
           "cached_read": 184037304,
           "cache_write": 0,
-          "output": 2331817,
+          "output": 2352269,
           "reasoning": 0
         },
-        "total": 218679283,
+        "total": 218717773,
         "share": 0.0068,
-        "cache_hit_rate": 0.8507,
+        "cache_hit_rate": 0.8506,
         "reports": {
           "cache_write": false,
           "reasoning": false,
           "list_cost": false
         },
-        "list_cost_usd": 87.08
+        "list_cost_usd": 87.31
       },
       {
         "family": "Claude Haiku",
@@ -1654,37 +1655,50 @@
       },
       {
         "date": "2026-12-13",
-        "calls": 179,
+        "calls": 185,
         "components": {
-          "fresh_input": 1244156,
+          "fresh_input": 1259403,
           "cached_read": 16655611,
           "cache_write": 0,
-          "output": 126531,
+          "output": 132116,
           "reasoning": 0
         },
-        "total": 18026298,
+        "total": 18047130,
+        "partial": false
+      },
+      {
+        "date": "2026-12-14",
+        "calls": 1,
+        "components": {
+          "fresh_input": 2791,
+          "cached_read": 0,
+          "cache_write": 0,
+          "output": 14867,
+          "reasoning": 0
+        },
+        "total": 17658,
         "partial": true
       }
     ],
     "cost": {
-      "list_total_usd": 5275.47,
-      "proxy_list_usd": 3529.46,
+      "list_total_usd": 5275.7,
+      "proxy_list_usd": 3529.69,
       "direct_list_usd": 1746.01,
       "basis": "published per token list prices; proxy figure computed by 9router, direct figure estimated by Hermes; not invoices",
       "free_tier_statement": false
     },
     "day_buckets": [
       0,
-      77890092,
-      251546203,
-      504985926,
+      74348072,
+      251396568,
+      498170107,
       2007395100
     ]
   },
-  "tokens_total": 31978075407,
+  "tokens_total": 31978113897,
   "tokens_cache_hit_rate": 0.944,
   "tokens_by_source": {
-    "9router_proxy": 10010821343,
+    "9router_proxy": 10010859833,
     "hermes_direct_claude": 3866018781,
     "claude_code_cli": 18101235283
   },
@@ -1780,13 +1794,14 @@
     "2026-12-10": 24803875,
     "2026-12-11": 21,
     "2026-12-12": 30,
-    "2026-12-13": 18026298
+    "2026-12-13": 18047130,
+    "2026-12-14": 17658
   },
   "tokens_levels": [
     0,
-    77890092,
-    251546203,
-    504985926
+    74348072,
+    251396568,
+    498170107
   ],
   "tokens_top_day": "2026-10-30",
   "tokens_top_day_value": 2007395100,
@@ -1858,16 +1873,16 @@
   },
   "leverage_ratio": 1,
   "jev": {
-    "verdicts_total": 306255,
-    "score_calls": 162125,
-    "choice_calls": 144130,
+    "verdicts_total": 306265,
+    "score_calls": 162130,
+    "choice_calls": 144135,
     "types": 37,
-    "active_days": 81,
-    "typical_day": 2375,
+    "active_days": 82,
+    "typical_day": 1924,
     "peak_count": 32951,
     "peak_day": "2026-10-07",
     "period_start": "2026-09-21",
-    "period_end": "2026-12-13",
+    "period_end": "2026-12-14",
     "p50_ms": 302,
     "p95_ms": 474,
     "p99_ms": 803,
@@ -1954,10 +1969,11 @@
       "2026-12-10": 167,
       "2026-12-11": 34,
       "2026-12-12": 16,
-      "2026-12-13": 57
+      "2026-12-13": 65,
+      "2026-12-14": 2
     },
     "by_source": {
-      "private": 274510,
+      "private": 274520,
       "research": 25891,
       "other": 5854
     },
@@ -1975,13 +1991,13 @@
     "bench_ft_high": 91
   },
   "jev_spend": {
-    "calls": 103992,
-    "input_tokens": 62902629,
-    "output_tokens": 11563976,
-    "total_tokens": 74466605,
-    "est_usd": 2.64191,
+    "calls": 103997,
+    "input_tokens": 62905566,
+    "output_tokens": 11564535,
+    "total_tokens": 74470101,
+    "est_usd": 2.642034,
     "since": "2026-10-07",
-    "per_day_usd": 0.0391,
+    "per_day_usd": 0.039,
     "tokens_per_call": 716,
     "daily": {
       "2026-10-07": {
@@ -2387,10 +2403,10 @@
         "total_tokens": 7685
       },
       "2026-12-13": {
-        "calls": 22,
-        "input_tokens": 12924,
-        "output_tokens": 2468,
-        "total_tokens": 15392
+        "calls": 27,
+        "input_tokens": 15861,
+        "output_tokens": 3027,
+        "total_tokens": 18888
       }
     }
   },
@@ -2405,21 +2421,21 @@
       "label": "Hermes",
       "carries": "the agent: chat, cron and kanban workers across every profile",
       "components": {
-        "fresh_input": 1031884338,
+        "fresh_input": 1031902376,
         "cached_read": 12429998272,
         "cache_write": 329212001,
-        "output": 85745513
+        "output": 85765965
       },
-      "total": 13876840124,
-      "calls": 157454,
+      "total": 13876878614,
+      "calls": 157461,
       "efficiency": {
         "cache_hit_rate": 0.9013,
         "cache_write_share": 0.0239,
         "output_share": 0.0062,
-        "tokens_per_call": 88133,
+        "tokens_per_call": 88129,
         "output_per_call": 545,
-        "fresh_input_per_call": 6554,
-        "tokens_per_completed": 3452809,
+        "fresh_input_per_call": 6553,
+        "tokens_per_completed": 3448528,
         "completed_unit": "kanban task or cron run"
       },
       "active_hours": 296.4,
@@ -2428,14 +2444,14 @@
         "kanban_done": 649,
         "kanban_total": 782,
         "kanban_run_failures": 219,
-        "cron_runs_completed": 3370,
-        "cron_runs_failed": 1784,
+        "cron_runs_completed": 3375,
+        "cron_runs_failed": 1786,
         "cron_success_rate": 0.6539,
         "sessions": 2757,
         "tool_calls": 114831
       },
       "tasks_note": "kanban tasks done plus cron runs completed, summed over every profile and board",
-      "completed": 4019,
+      "completed": 4024,
       "by_model": {
         "9router|claude-opus-5": {
           "model": "claude-opus-5",
@@ -9246,22 +9262,22 @@
           "via": "9router",
           "group": "Other",
           "components": {
-            "fresh_input": 8762127,
+            "fresh_input": 8772660,
             "cached_read": 45635374,
             "cache_write": 0,
-            "output": 496394
+            "output": 497947
           },
-          "total": 54893895,
-          "calls": 1051,
+          "total": 54905981,
+          "calls": 1055,
           "efficiency": {
-            "cache_hit_rate": 0.8389,
+            "cache_hit_rate": 0.8388,
             "cache_write_share": 0.0,
-            "output_share": 0.009,
-            "tokens_per_call": 52230,
+            "output_share": 0.0091,
+            "tokens_per_call": 52044,
             "output_per_call": 472,
-            "fresh_input_per_call": 8337
+            "fresh_input_per_call": 8315
           },
-          "cost_usd": 26.11,
+          "cost_usd": 26.19,
           "turns_completed": 0,
           "tool_calls": 0,
           "by_day": {
@@ -9336,11 +9352,11 @@
               45
             ],
             "2026-12-13": [
-              869863,
+              880396,
               15317880,
               0,
-              109785,
-              132
+              111338,
+              136
             ]
           },
           "share": 0.004
@@ -9474,20 +9490,20 @@
           "via": "9router",
           "group": "Other",
           "components": {
-            "fresh_input": 18903835,
+            "fresh_input": 18905583,
             "cached_read": 118103375,
             "cache_write": 0,
-            "output": 1343515
+            "output": 1343542
           },
-          "total": 138350725,
-          "calls": 1920,
+          "total": 138352500,
+          "calls": 1921,
           "efficiency": {
             "cache_hit_rate": 0.862,
             "cache_write_share": 0.0,
             "output_share": 0.0097,
-            "tokens_per_call": 72058,
-            "output_per_call": 700,
-            "fresh_input_per_call": 9846
+            "tokens_per_call": 72021,
+            "output_per_call": 699,
+            "fresh_input_per_call": 9842
           },
           "cost_usd": 47.96,
           "turns_completed": 0,
@@ -9564,11 +9580,11 @@
               247
             ],
             "2026-12-13": [
-              369247,
+              370995,
               1337731,
               0,
-              16666,
-              37
+              16693,
+              38
             ]
           },
           "share": 0.01
@@ -9578,22 +9594,22 @@
           "via": "9router",
           "group": "Other",
           "components": {
-            "fresh_input": 78858,
+            "fresh_input": 84615,
             "cached_read": 0,
             "cache_write": 0,
-            "output": 184757
+            "output": 203629
           },
-          "total": 263615,
-          "calls": 21,
+          "total": 288244,
+          "calls": 23,
           "efficiency": {
             "cache_hit_rate": 0.0,
             "cache_write_share": 0.0,
-            "output_share": 0.7009,
-            "tokens_per_call": 12553,
-            "output_per_call": 8798,
-            "fresh_input_per_call": 3755
+            "output_share": 0.7064,
+            "tokens_per_call": 12532,
+            "output_per_call": 8853,
+            "fresh_input_per_call": 3679
           },
-          "cost_usd": 1.62,
+          "cost_usd": 1.77,
           "turns_completed": 0,
           "tool_calls": 0,
           "by_day": {
@@ -9659,6 +9675,20 @@
               0,
               18871,
               2
+            ],
+            "2026-12-13": [
+              2966,
+              0,
+              0,
+              4005,
+              1
+            ],
+            "2026-12-14": [
+              2791,
+              0,
+              0,
+              14867,
+              1
             ]
           },
           "share": 0.0
@@ -11074,11 +11104,18 @@
           3
         ],
         "2026-12-13": [
-          1244156,
+          1259403,
           16655611,
           0,
-          126531,
-          179
+          132116,
+          185
+        ],
+        "2026-12-14": [
+          2791,
+          0,
+          0,
+          14867,
+          1
         ]
       },
       "day_fields": [
