@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "built_on": "2026-12-13",
-  "built_at": "2026-12-13T00:41:59+05:30",
+  "built_at": "2026-12-13T06:42:09+05:30",
   "timezone": "Asia/Kolkata",
   "hours_total": 620.2,
   "hours_by_day": {
@@ -115,7 +115,7 @@
     "timezone": "Asia/Kolkata (IST)"
   },
   "tokens": {
-    "as_of": "2026-12-12T19:12:01Z",
+    "as_of": "2026-12-13T01:12:10Z",
     "window": {
       "start": "2026-09-13",
       "end": "2026-12-13",
@@ -128,32 +128,32 @@
       "output"
     ],
     "components": {
-      "fresh_input": 1030832263,
+      "fresh_input": 1030832281,
       "cached_read": 30005491284,
       "cache_write": 748680179,
-      "output": 175045383,
+      "output": 175045385,
       "reasoning": 4354333
     },
-    "total": 31960049109,
-    "input_total": 31785003726,
+    "total": 31960049129,
+    "input_total": 31785003744,
     "cache_hit_rate": 0.944,
     "output_share": 0.0055,
-    "calls": 247996,
+    "calls": 247998,
     "by_source": [
       {
         "id": "ninerouter",
         "label": "9router proxy",
         "api_style": "openai",
         "carries": "Gemini Flash, Claude Sonnet and a few other models over an OpenAI style API",
-        "calls": 133196,
+        "calls": 133198,
         "components": {
-          "fresh_input": 1029107099,
+          "fresh_input": 1029107117,
           "cached_read": 8906488622,
           "cache_write": 0,
-          "output": 57199324,
+          "output": 57199326,
           "reasoning": 0
         },
-        "total": 9992795045,
+        "total": 9992795065,
         "cache_hit_rate": 0.8964,
         "reports": {
           "cache_write": false,
@@ -357,15 +357,15 @@
         "sources": [
           "ninerouter"
         ],
-        "calls": 920,
+        "calls": 922,
         "components": {
-          "fresh_input": 7248296,
+          "fresh_input": 7248314,
           "cached_read": 24607230,
           "cache_write": 0,
-          "output": 373556,
+          "output": 373558,
           "reasoning": 0
         },
-        "total": 32229082,
+        "total": 32229102,
         "share": 0.001,
         "cache_hit_rate": 0.7725,
         "reports": {
@@ -1654,15 +1654,15 @@
       },
       {
         "date": "2026-12-13",
-        "calls": 0,
+        "calls": 2,
         "components": {
-          "fresh_input": 0,
+          "fresh_input": 18,
           "cached_read": 0,
           "cache_write": 0,
-          "output": 0,
+          "output": 2,
           "reasoning": 0
         },
-        "total": 0,
+        "total": 20,
         "partial": true
       }
     ],
@@ -1681,10 +1681,10 @@
       2007395100
     ]
   },
-  "tokens_total": 31960049109,
+  "tokens_total": 31960049129,
   "tokens_cache_hit_rate": 0.944,
   "tokens_by_source": {
-    "9router_proxy": 9992795045,
+    "9router_proxy": 9992795065,
     "hermes_direct_claude": 3866018781,
     "claude_code_cli": 18101235283
   },
@@ -1780,7 +1780,7 @@
     "2026-12-10": 24803875,
     "2026-12-11": 21,
     "2026-12-12": 30,
-    "2026-12-13": 0
+    "2026-12-13": 20
   },
   "tokens_levels": [
     0,
@@ -1851,16 +1851,16 @@
   "jobs_enabled": 58,
   "jobs_recurring": 58,
   "messages": {
-    "total_dedup": 674444,
-    "agent_replies": 243108,
+    "total_dedup": 674448,
+    "agent_replies": 243112,
     "tool_results": 247867,
     "human": 183469
   },
   "leverage_ratio": 1,
   "jev": {
-    "verdicts_total": 306202,
-    "score_calls": 162096,
-    "choice_calls": 144106,
+    "verdicts_total": 306206,
+    "score_calls": 162098,
+    "choice_calls": 144108,
     "types": 37,
     "active_days": 81,
     "typical_day": 2375,
@@ -1954,10 +1954,10 @@
       "2026-12-10": 167,
       "2026-12-11": 34,
       "2026-12-12": 16,
-      "2026-12-13": 4
+      "2026-12-13": 8
     },
     "by_source": {
-      "private": 274462,
+      "private": 274466,
       "research": 25891,
       "other": 5849
     },
@@ -1975,11 +1975,11 @@
     "bench_ft_high": 91
   },
   "jev_spend": {
-    "calls": 103968,
-    "input_tokens": 62888532,
-    "output_tokens": 11561284,
-    "total_tokens": 74449816,
-    "est_usd": 2.641318,
+    "calls": 103970,
+    "input_tokens": 62889705,
+    "output_tokens": 11561508,
+    "total_tokens": 74451213,
+    "est_usd": 2.641368,
     "since": "2026-10-07",
     "per_day_usd": 0.0395,
     "tokens_per_call": 716,
@@ -2381,10 +2381,10 @@
         "total_tokens": 9098
       },
       "2026-12-12": {
-        "calls": 9,
-        "input_tokens": 5277,
-        "output_tokens": 1011,
-        "total_tokens": 6288
+        "calls": 11,
+        "input_tokens": 6450,
+        "output_tokens": 1235,
+        "total_tokens": 7685
       }
     }
   },
@@ -2399,37 +2399,37 @@
       "label": "Hermes",
       "carries": "the agent: chat, cron and kanban workers across every profile",
       "components": {
-        "fresh_input": 1030640182,
+        "fresh_input": 1030640200,
         "cached_read": 12413342661,
         "cache_write": 329212001,
-        "output": 85618982
+        "output": 85618984
       },
-      "total": 13858813826,
-      "calls": 157275,
+      "total": 13858813846,
+      "calls": 157277,
       "efficiency": {
         "cache_hit_rate": 0.9013,
         "cache_write_share": 0.0239,
         "output_share": 0.0062,
-        "tokens_per_call": 88118,
+        "tokens_per_call": 88117,
         "output_per_call": 544,
         "fresh_input_per_call": 6553,
-        "tokens_per_completed": 3457788,
+        "tokens_per_completed": 3456063,
         "completed_unit": "kanban task or cron run"
       },
       "active_hours": 295.6,
       "active_days": 74,
       "tasks": {
         "kanban_done": 646,
-        "kanban_total": 778,
-        "kanban_run_failures": 217,
-        "cron_runs_completed": 3362,
-        "cron_runs_failed": 1783,
-        "cron_success_rate": 0.6534,
-        "sessions": 2749,
+        "kanban_total": 779,
+        "kanban_run_failures": 219,
+        "cron_runs_completed": 3364,
+        "cron_runs_failed": 1784,
+        "cron_success_rate": 0.6535,
+        "sessions": 2751,
         "tool_calls": 114542
       },
       "tasks_note": "kanban tasks done plus cron runs completed, summed over every profile and board",
-      "completed": 4008,
+      "completed": 4010,
       "by_model": {
         "9router|claude-opus-5": {
           "model": "claude-opus-5",
@@ -5843,20 +5843,20 @@
           "via": "9router",
           "group": "GPT",
           "components": {
-            "fresh_input": 3109259,
+            "fresh_input": 3109277,
             "cached_read": 3752576,
             "cache_write": 0,
-            "output": 151007
+            "output": 151009
           },
-          "total": 7012842,
-          "calls": 404,
+          "total": 7012862,
+          "calls": 406,
           "efficiency": {
             "cache_hit_rate": 0.5469,
             "cache_write_share": 0.0,
             "output_share": 0.0215,
-            "tokens_per_call": 17359,
-            "output_per_call": 374,
-            "fresh_input_per_call": 7696
+            "tokens_per_call": 17273,
+            "output_per_call": 372,
+            "fresh_input_per_call": 7658
           },
           "cost_usd": 13.97,
           "turns_completed": 0,
@@ -5980,6 +5980,13 @@
               0,
               3,
               3
+            ],
+            "2026-12-13": [
+              18,
+              0,
+              0,
+              2,
+              2
             ]
           },
           "share": 0.0005
@@ -11031,6 +11038,13 @@
           0,
           3,
           3
+        ],
+        "2026-12-13": [
+          18,
+          0,
+          0,
+          2,
+          2
         ]
       },
       "day_fields": [
