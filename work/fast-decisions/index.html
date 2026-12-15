@@ -201,7 +201,7 @@
 
       <div class="metrics-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:var(--s2);margin-block:var(--s3);">
         <div class="panel" style="padding:var(--s3);text-align:center;">
-          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">306,355</div>
+          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">306,370</div>
           <div class="small muted">Total decisions</div>
         </div>
         <div class="panel" style="padding:var(--s3);text-align:center;">
@@ -322,7 +322,7 @@
     <rect x="666.6" y="208.5" width="4.0" height="1.5" rx="2" fill="var(--accent)"><title>12 Dec 2026: 16 decisions</title></rect>
     <rect x="674.2" y="208.5" width="4.0" height="1.5" rx="2" fill="var(--accent)"><title>13 Dec 2026: 65 decisions</title></rect>
     <rect x="681.8" y="208.5" width="4.0" height="1.5" rx="2" fill="var(--accent)"><title>14 Dec 2026: 50 decisions</title></rect>
-    <rect x="689.4" y="208.5" width="4.0" height="1.5" rx="2" fill="var(--accent)"><title>15 Dec 2026: 42 decisions</title></rect>
+    <rect x="689.4" y="208.5" width="4.0" height="1.5" rx="2" fill="var(--accent)"><title>15 Dec 2026: 57 decisions</title></rect>
   </g>
   <g id="x-axis-labels">
     <text x="69.0" y="228" font-family="'Source Sans 3',sans-serif" font-size="13"  text-anchor="middle" style="fill:var(--muted)">21 Sep</text>
@@ -442,7 +442,7 @@
               <tr><td>12 Dec 2026</td><td>16</td></tr>
               <tr><td>13 Dec 2026</td><td>65</td></tr>
               <tr><td>14 Dec 2026</td><td>50</td></tr>
-              <tr><td>15 Dec 2026</td><td>42</td></tr>
+              <tr><td>15 Dec 2026</td><td>57</td></tr>
             </tbody>
           </table>
         </div>
@@ -463,7 +463,7 @@
             <tr><td>95th percentile (p95)</td><td class="mono">474 ms</td></tr>
             <tr><td>99th percentile (p99)</td><td class="mono">803 ms</td></tr>
             <tr><td>Handed to fallback route</td><td class="mono">121 (0.04%)</td></tr>
-            <tr><td>Score calls / choice calls</td><td class="mono">162,187 / 144,168</td></tr>
+            <tr><td>Score calls / choice calls</td><td class="mono">162,196 / 144,174</td></tr>
           </tbody>
         </table>
       </div>
@@ -499,9 +499,9 @@
             <tr><th scope="col">Decision family</th><th scope="col">Decisions</th><th scope="col">Share</th><th scope="col">Previous route</th></tr>
           </thead>
           <tbody>
-            <tr><td>A private work workflow</td><td class="mono">274,586</td><td class="mono">90%</td><td>Chat model call</td></tr>
+            <tr><td>A private work workflow</td><td class="mono">274,598</td><td class="mono">90%</td><td>Chat model call</td></tr>
             <tr><td>Research headline relevance</td><td class="mono">25,891</td><td class="mono">8%</td><td>Chat model call</td></tr>
-            <tr><td>Everything else (memory curation, email category, next action, model tier choice)</td><td class="mono">5,878</td><td class="mono">1.9%</td><td>Chat model call or fixed rule</td></tr>
+            <tr><td>Everything else (memory curation, email category, next action, model tier choice)</td><td class="mono">5,881</td><td class="mono">1.9%</td><td>Chat model call or fixed rule</td></tr>
           </tbody>
         </table>
       </div>
@@ -511,9 +511,9 @@
     <!-- Section 6: What it costs -->
     <section class="section" id="what-it-costs" data-ix="reveal">
       <h2>What it costs</h2>
-      <p>On a measured sample of 104,030 calls since 7 Oct 2026, the typed decision layer processed 62,924,979 input tokens and 11,568,240 output tokens (74,493,219 total tokens, about 716 tokens per call) and cost $2.6428, an average of about $0.0380 per day.</p>
+      <p>On a measured sample of 104,036 calls since 7 Oct 2026, the typed decision layer processed 62,928,528 input tokens and 11,568,916 output tokens (74,497,444 total tokens, about 716 tokens per call) and cost $2.6430, an average of about $0.0379 per day.</p>
       <p>Output tokens are free on this service; list price was $0.042 per million input tokens.</p>
-      <p>Earlier verdicts in the log are not metered for tokens. Because I do not record the tokens a chat model would have used for each decision, I do not publish an estimated reduction figure. The measured fact is narrower: 306,355 decisions were handled by this layer instead of calling a chat model.</p>
+      <p>Earlier verdicts in the log are not metered for tokens. Because I do not record the tokens a chat model would have used for each decision, I do not publish an estimated reduction figure. The measured fact is narrower: 306,370 decisions were handled by this layer instead of calling a chat model.</p>
     </section>
 
     <!-- Section 7: Where I never use it -->
@@ -544,7 +544,7 @@
     <!-- Method Note -->
     <div class="panel" style="margin-top:var(--s5);">
       <h3 style="margin-top:0;font-size:1rem;">Method note</h3>
-      <p class="small muted">Decision counts, latency percentiles, fallback counts, and call site numbers are read from the verdict log and decision registry at build time and refreshed every 6 hours. Test rows (identifiers starting with smoke, test, or probe) are excluded before counting. Times are wall-clock per call as logged by my client, including network latency. Fallback measures availability when the model returned no usable answer, not correctness against ground truth. Token and spend counts are from the meter started on 7 Oct 2026 (104,030 calls); earlier calls were not token-metered. Jev runs through its own service rather than the model gateway, so none of these calls appear in the Token ledger.</p>
+      <p class="small muted">Decision counts, latency percentiles, fallback counts, and call site numbers are read from the verdict log and decision registry at build time and refreshed every 6 hours. Test rows (identifiers starting with smoke, test, or probe) are excluded before counting. Times are wall-clock per call as logged by my client, including network latency. Fallback measures availability when the model returned no usable answer, not correctness against ground truth. Token and spend counts are from the meter started on 7 Oct 2026 (104,036 calls); earlier calls were not token-metered. Jev runs through its own service rather than the model gateway, so none of these calls appear in the Token ledger.</p>
     </div>
   </article>
 <nav class="pager wrap" aria-label="Case study navigation">
@@ -578,7 +578,7 @@
     </div>
     <div class="foot-col">
       <h2 class="foot-h">About this site</h2>
-      <p class="foot-note">Figures recounted from project files at build time; last build 15 Dec 2026.</p>
+      <p class="foot-note">Figures recounted from project files at build time; last build 16 Dec 2026.</p>
       <ul class="foot-links">
         <li><a href="/log/sources/">How I source these numbers</a></li>
         <li><a href="/privacy/">Privacy</a></li>
