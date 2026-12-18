@@ -201,7 +201,7 @@
 
       <div class="metrics-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:var(--s2);margin-block:var(--s3);">
         <div class="panel" style="padding:var(--s3);text-align:center;">
-          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">319,561</div>
+          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">320,822</div>
           <div class="small muted">Total decisions</div>
         </div>
         <div class="panel" style="padding:var(--s3);text-align:center;">
@@ -213,7 +213,7 @@
           <div class="small muted">Median answer time</div>
         </div>
         <div class="panel" style="padding:var(--s3);text-align:center;">
-          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">0.09%</div>
+          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">0.48%</div>
           <div class="small muted">Handed to fallback</div>
         </div>
       </div>
@@ -325,7 +325,7 @@
     <rect x="667.7" y="208.5" width="4.0" height="1.5" rx="2" fill="var(--accent)"><title>15 Dec 2026: 57 decisions</title></rect>
     <rect x="675.0" y="188.0" width="4.0" height="22.0" rx="2" fill="var(--accent)"><title>16 Dec 2026: 4,535 decisions</title></rect>
     <rect x="682.3" y="180.1" width="4.0" height="29.9" rx="2" fill="var(--accent)"><title>17 Dec 2026: 6,149 decisions</title></rect>
-    <rect x="689.7" y="197.8" width="4.0" height="12.2" rx="2" fill="var(--accent)"><title>18 Dec 2026: 2,507 decisions</title></rect>
+    <rect x="689.7" y="191.7" width="4.0" height="18.3" rx="2" fill="var(--accent)"><title>18 Dec 2026: 3,768 decisions</title></rect>
   </g>
   <g id="x-axis-labels">
     <text x="69.0" y="228" font-family="'Source Sans 3',sans-serif" font-size="13"  text-anchor="middle" style="fill:var(--muted)">21 Sep</text>
@@ -359,7 +359,7 @@
     <text x="691.7" y="228" font-family="'Source Sans 3',sans-serif" font-size="13"  text-anchor="middle" style="fill:var(--muted)">18 Dec</text>
   </g>
 </svg>
-        <figcaption>Daily volume of typed decisions across 86 active days. The tall bar on 7 Oct 2026 is a one-off backlog sweep of 32,951 decisions; a typical active day is about 2,441 decisions. <button class="show-data" type="button" aria-expanded="false" aria-controls="dec-data" hidden>Show data</button></figcaption>
+        <figcaption>Daily volume of typed decisions across 86 active days. The tall bar on 7 Oct 2026 is a one-off backlog sweep of 32,951 decisions; a typical active day is about 2,810 decisions. <button class="show-data" type="button" aria-expanded="false" aria-controls="dec-data" hidden>Show data</button></figcaption>
         <div class="dtable sr-only sr_only" id="dec-data">
           <table>
             <thead><tr><th>Date</th><th>Decisions</th></tr></thead>
@@ -449,7 +449,7 @@
               <tr><td>15 Dec 2026</td><td>57</td></tr>
               <tr><td>16 Dec 2026</td><td>4,535</td></tr>
               <tr><td>17 Dec 2026</td><td>6,149</td></tr>
-              <tr><td>18 Dec 2026</td><td>2,507</td></tr>
+              <tr><td>18 Dec 2026</td><td>3,768</td></tr>
             </tbody>
           </table>
         </div>
@@ -467,10 +467,10 @@
           </thead>
           <tbody>
             <tr><td>Median answer time (p50)</td><td class="mono">301 ms</td></tr>
-            <tr><td>95th percentile (p95)</td><td class="mono">479.3217182159424 ms</td></tr>
-            <tr><td>99th percentile (p99)</td><td class="mono">822 ms</td></tr>
-            <tr><td>Handed to fallback route</td><td class="mono">283 (0.09%)</td></tr>
-            <tr><td>Score calls / choice calls</td><td class="mono">168,956 / 150,605</td></tr>
+            <tr><td>95th percentile (p95)</td><td class="mono">478 ms</td></tr>
+            <tr><td>99th percentile (p99)</td><td class="mono">821 ms</td></tr>
+            <tr><td>Handed to fallback route</td><td class="mono">1535 (0.48%)</td></tr>
+            <tr><td>Score calls / choice calls</td><td class="mono">169,591 / 151,231</td></tr>
           </tbody>
         </table>
       </div>
@@ -506,9 +506,9 @@
             <tr><th scope="col">Decision family</th><th scope="col">Decisions</th><th scope="col">Share</th><th scope="col">Previous route</th></tr>
           </thead>
           <tbody>
-            <tr><td>A private work workflow</td><td class="mono">287,440</td><td class="mono">90%</td><td>Chat model call</td></tr>
+            <tr><td>A private work workflow</td><td class="mono">288,692</td><td class="mono">90%</td><td>Chat model call</td></tr>
             <tr><td>Research headline relevance</td><td class="mono">25,891</td><td class="mono">8%</td><td>Chat model call</td></tr>
-            <tr><td>Everything else (memory curation, email category, next action, model tier choice)</td><td class="mono">6,230</td><td class="mono">1.9%</td><td>Chat model call or fixed rule</td></tr>
+            <tr><td>Everything else (memory curation, email category, next action, model tier choice)</td><td class="mono">6,239</td><td class="mono">1.9%</td><td>Chat model call or fixed rule</td></tr>
           </tbody>
         </table>
       </div>
@@ -520,7 +520,7 @@
       <h2>What it costs</h2>
       <p>On a measured sample of 110,387 calls since 7 Oct 2026, the typed decision layer processed 66,667,228 input tokens and 12,279,763 output tokens (78,946,991 total tokens, about 715 tokens per call) and cost $2.8000, an average of about $0.0387 per day.</p>
       <p>Output tokens are free on this service; list price was $0.042 per million input tokens.</p>
-      <p>Earlier verdicts in the log are not metered for tokens. Because I do not record the tokens a chat model would have used for each decision, I do not publish an estimated reduction figure. The measured fact is narrower: 319,561 decisions were handled by this layer instead of calling a chat model.</p>
+      <p>Earlier verdicts in the log are not metered for tokens. Because I do not record the tokens a chat model would have used for each decision, I do not publish an estimated reduction figure. The measured fact is narrower: 320,822 decisions were handled by this layer instead of calling a chat model.</p>
     </section>
 
     <!-- Section 7: Where I never use it -->
@@ -541,7 +541,7 @@
     <section class="section" id="limits" data-ix="reveal">
       <h2>Limits</h2>
       <p>The typed decision model is not free of mistakes. On public classification datasets, a third party measured this model at 76 to 95 depending on the dataset, against 77 to 96 for a large chat model and 88 to 91 for a fine-tuned small classifier. Those benchmarks come from public datasets and are not my data; I treat them as an external reference, not a result on my workflows.</p>
-      <p>In my own use, 0.09% of calls returned no usable answer and went to the backup route. It answers only the narrow, typed questions I configure; it cannot reason through anything open-ended or explain why it reached a decision.</p>
+      <p>In my own use, 0.48% of calls returned no usable answer and went to the backup route. It answers only the narrow, typed questions I configure; it cannot reason through anything open-ended or explain why it reached a decision.</p>
       <p>The current service runs on limited credit, so I am testing a free and local typed decision model to take over the same role. This page describes an architectural role rather than a permanent vendor.</p>
       <p>Decisions that matter stay deterministic or come to me because a cheap wrong answer that cannot be undone is not cheap.</p>
 
