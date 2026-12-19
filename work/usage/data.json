@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T01:12:08Z",
+  "as_of": "2026-12-19T07:12:17Z",
   "window": {
     "start": "2026-09-13",
     "end": "2026-12-19",
@@ -12,17 +12,17 @@
     "output"
   ],
   "components": {
-    "fresh_input": 1034247758,
-    "cached_read": 30034031382,
-    "cache_write": 748680179,
-    "output": 175468187,
+    "fresh_input": 1034265586,
+    "cached_read": 31728091724,
+    "cache_write": 792756094,
+    "output": 185594132,
     "reasoning": 4354333
   },
-  "total": 31992427506,
-  "input_total": 31816959319,
-  "cache_hit_rate": 0.944,
+  "total": 33740707536,
+  "input_total": 33555113404,
+  "cache_hit_rate": 0.9456,
   "output_share": 0.0055,
-  "calls": 248564,
+  "calls": 257100,
   "by_source": [
     {
       "id": "ninerouter",
@@ -51,16 +51,16 @@
       "label": "Hermes direct",
       "api_style": "anthropic",
       "carries": "my runtime calling Claude directly on a subscription",
-      "calls": 24079,
+      "calls": 22126,
       "components": {
-        "fresh_input": 1533083,
-        "cached_read": 3506854039,
-        "cache_write": 329212001,
-        "output": 28419658,
+        "fresh_input": 1528728,
+        "cached_read": 3166802890,
+        "cache_write": 320136784,
+        "output": 26633761,
         "reasoning": 4354333
       },
-      "total": 3866018781,
-      "cache_hit_rate": 0.9138,
+      "total": 3515102163,
+      "cache_hit_rate": 0.9078,
       "reports": {
         "cache_write": true,
         "reasoning": true,
@@ -73,16 +73,16 @@
       "label": "Claude Code",
       "api_style": "anthropic",
       "carries": "the CLI, read from its own transcripts",
-      "calls": 90721,
+      "calls": 101210,
       "components": {
-        "fresh_input": 192081,
-        "cached_read": 17592148623,
-        "cache_write": 419468178,
-        "output": 89426401,
+        "fresh_input": 214264,
+        "cached_read": 19626260114,
+        "cache_write": 472619310,
+        "output": 101338243,
         "reasoning": 0
       },
-      "total": 18101235283,
-      "cache_hit_rate": 0.9767,
+      "total": 20200431931,
+      "cache_hit_rate": 0.9765,
       "reports": {
         "cache_write": true,
         "reasoning": false,
@@ -99,16 +99,16 @@
         "hermes",
         "ninerouter"
       ],
-      "calls": 63889,
+      "calls": 66936,
       "components": {
-        "fresh_input": 2319990,
-        "cached_read": 12517818659,
-        "cache_write": 396034848,
-        "output": 66438584,
+        "fresh_input": 2326253,
+        "cached_read": 13213275418,
+        "cache_write": 417309051,
+        "output": 69630021,
         "reasoning": 3006208
       },
-      "total": 12982612081,
-      "share": 0.4058,
+      "total": 13702540743,
+      "share": 0.4061,
       "cache_hit_rate": 0.9692,
       "reports": {
         "cache_write": false,
@@ -116,6 +116,31 @@
         "list_cost": false
       },
       "list_cost_usd": 1105.45
+    },
+    {
+      "family": "Claude Sonnet",
+      "sources": [
+        "claude_code",
+        "hermes",
+        "ninerouter"
+      ],
+      "calls": 57111,
+      "components": {
+        "fresh_input": 64938463,
+        "cached_read": 9047125821,
+        "cache_write": 343121120,
+        "output": 53378374,
+        "reasoning": 1348125
+      },
+      "total": 9508563778,
+      "share": 0.2818,
+      "cache_hit_rate": 0.9568,
+      "reports": {
+        "cache_write": false,
+        "reasoning": false,
+        "list_cost": false
+      },
+      "list_cost_usd": 987.67
     },
     {
       "family": "Gemini Flash",
@@ -131,7 +156,7 @@
         "reasoning": 0
       },
       "total": 9293482410,
-      "share": 0.2905,
+      "share": 0.2754,
       "cache_hit_rate": 0.9007,
       "reports": {
         "cache_write": false,
@@ -141,46 +166,21 @@
       "list_cost_usd": 3057.97
     },
     {
-      "family": "Claude Sonnet",
-      "sources": [
-        "claude_code",
-        "hermes",
-        "ninerouter"
-      ],
-      "calls": 51956,
-      "components": {
-        "fresh_input": 64927618,
-        "cached_read": 8085948382,
-        "cache_write": 323146309,
-        "output": 47186934,
-        "reasoning": 1348125
-      },
-      "total": 8521209243,
-      "share": 0.2664,
-      "cache_hit_rate": 0.9542,
-      "reports": {
-        "cache_write": false,
-        "reasoning": false,
-        "list_cost": false
-      },
-      "list_cost_usd": 987.67
-    },
-    {
       "family": "Claude Fable",
       "sources": [
         "claude_code"
       ],
-      "calls": 2921,
+      "calls": 3145,
       "components": {
-        "fresh_input": 8364,
-        "cached_read": 745120285,
-        "cache_write": 20397635,
-        "output": 4445813,
+        "fresh_input": 8882,
+        "cached_read": 776437684,
+        "cache_write": 22088886,
+        "output": 4836299,
         "reasoning": 0
       },
-      "total": 769972097,
-      "share": 0.0241,
-      "cache_hit_rate": 0.9733,
+      "total": 803371751,
+      "share": 0.0238,
+      "cache_hit_rate": 0.9723,
       "reports": {
         "cache_write": true,
         "reasoning": false,
@@ -194,7 +194,7 @@
         "claude_code",
         "ninerouter"
       ],
-      "calls": 3820,
+      "calls": 3830,
       "components": {
         "fresh_input": 33779161,
         "cached_read": 189754879,
@@ -203,7 +203,7 @@
         "reasoning": 0
       },
       "total": 226099627,
-      "share": 0.0071,
+      "share": 0.0067,
       "cache_hit_rate": 0.8489,
       "reports": {
         "cache_write": false,
@@ -218,17 +218,17 @@
         "claude_code",
         "ninerouter"
       ],
-      "calls": 2156,
+      "calls": 2256,
       "components": {
-        "fresh_input": 3832322,
-        "cached_read": 129941662,
-        "cache_write": 9101387,
-        "output": 1866510,
+        "fresh_input": 3832524,
+        "cached_read": 136050407,
+        "cache_write": 10237037,
+        "output": 2219092,
         "reasoning": 0
       },
-      "total": 144741881,
+      "total": 152339060,
       "share": 0.0045,
-      "cache_hit_rate": 0.9095,
+      "cache_hit_rate": 0.9063,
       "reports": {
         "cache_write": false,
         "reasoning": false,
@@ -1473,28 +1473,28 @@
     },
     {
       "date": "2026-12-08",
-      "calls": 145,
+      "calls": 1641,
       "components": {
-        "fresh_input": 1191659,
-        "cached_read": 4486394,
-        "cache_write": 0,
-        "output": 82723,
+        "fresh_input": 1194823,
+        "cached_read": 266682806,
+        "cache_write": 5183358,
+        "output": 1165385,
         "reasoning": 0
       },
-      "total": 5760776,
+      "total": 274226372,
       "partial": false
     },
     {
       "date": "2026-12-09",
-      "calls": 401,
+      "calls": 838,
       "components": {
-        "fresh_input": 3245185,
-        "cached_read": 20246516,
-        "cache_write": 276877,
-        "output": 203946,
+        "fresh_input": 3246105,
+        "cached_read": 103792169,
+        "cache_write": 1961739,
+        "output": 444777,
         "reasoning": 0
       },
-      "total": 23972524,
+      "total": 109444790,
       "partial": false
     },
     {
@@ -1525,85 +1525,85 @@
     },
     {
       "date": "2026-12-12",
-      "calls": 3,
+      "calls": 94,
       "components": {
-        "fresh_input": 27,
-        "cached_read": 0,
-        "cache_write": 0,
-        "output": 3,
+        "fresh_input": 229,
+        "cached_read": 17873943,
+        "cache_write": 1087406,
+        "output": 158023,
         "reasoning": 0
       },
-      "total": 30,
+      "total": 19119601,
       "partial": false
     },
     {
       "date": "2026-12-13",
-      "calls": 185,
+      "calls": 349,
       "components": {
-        "fresh_input": 1259403,
-        "cached_read": 16655611,
-        "cache_write": 0,
-        "output": 132116,
+        "fresh_input": 1259781,
+        "cached_read": 54297190,
+        "cache_write": 2138073,
+        "output": 494452,
         "reasoning": 0
       },
-      "total": 18047130,
+      "total": 58189496,
       "partial": false
     },
     {
       "date": "2026-12-14",
-      "calls": 58,
+      "calls": 188,
       "components": {
-        "fresh_input": 211965,
-        "cached_read": 608145,
-        "cache_write": 0,
-        "output": 49281,
+        "fresh_input": 212241,
+        "cached_read": 31969264,
+        "cache_write": 651696,
+        "output": 212792,
         "reasoning": 0
       },
-      "total": 869391,
+      "total": 33045993,
       "partial": false
     },
     {
       "date": "2026-12-15",
-      "calls": 88,
+      "calls": 296,
       "components": {
-        "fresh_input": 530609,
-        "cached_read": 765573,
-        "cache_write": 0,
-        "output": 92416,
+        "fresh_input": 531047,
+        "cached_read": 39951782,
+        "cache_write": 1211803,
+        "output": 292013,
         "reasoning": 0
       },
-      "total": 1388598,
+      "total": 41986645,
       "partial": false
     },
     {
       "date": "2026-12-16",
-      "calls": 237,
+      "calls": 4127,
       "components": {
-        "fresh_input": 1413518,
-        "cached_read": 10510769,
-        "cache_write": 0,
-        "output": 148991,
+        "fresh_input": 1421578,
+        "cached_read": 807735480,
+        "cache_write": 19363709,
+        "output": 5455422,
         "reasoning": 0
       },
-      "total": 12073278,
+      "total": 833976189,
       "partial": false
     },
     {
       "date": "2026-12-17",
-      "calls": 0,
+      "calls": 2119,
       "components": {
-        "fresh_input": 0,
-        "cached_read": 0,
-        "cache_write": 0,
-        "output": 0,
+        "fresh_input": 4390,
+        "cached_read": 425030716,
+        "cache_write": 12755008,
+        "output": 2612557,
         "reasoning": 0
       },
-      "total": 0,
+      "total": 440402671,
       "partial": false
     },
     {
       "date": "2026-12-18",
-      "calls": 0,
+      "calls": 1,
       "components": {
         "fresh_input": 0,
         "cached_read": 0,
@@ -1637,9 +1637,9 @@
   },
   "day_buckets": [
     0,
-    73081303,
-    249207682,
-    498170107,
+    79479977,
+    258372966,
+    504985926,
     2007395100
   ]
 }
