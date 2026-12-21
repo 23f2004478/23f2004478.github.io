@@ -86,7 +86,7 @@
       return /^\/resume\/[^\/]+\.pdf$/i.test(path) ? 'resume-download' : '';
     }
     if (/\.pdf$/i.test(path) && /^\/resume\//i.test(path)) return 'resume-download';
-    if (host === 'termly-iimr.vercel.app') return 'termly-click';
+    if (host === 'termly-iimr.pages.dev') return 'termly-click';
     if (host === 'linkedin.com' || /\.linkedin\.com$/.test(host)) return 'linkedin-click';
     if (host === 'topmate.io') return 'topmate-click';
     if (host === 'orcid.org') return 'orcid-click';
