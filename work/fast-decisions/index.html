@@ -201,7 +201,7 @@
 
       <div class="metrics-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:var(--s2);margin-block:var(--s3);">
         <div class="panel" style="padding:var(--s3);text-align:center;">
-          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">337,298</div>
+          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">338,633</div>
           <div class="small muted">Total decisions</div>
         </div>
         <div class="panel" style="padding:var(--s3);text-align:center;">
@@ -213,7 +213,7 @@
           <div class="small muted">Median answer time</div>
         </div>
         <div class="panel" style="padding:var(--s3);text-align:center;">
-          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">5.23%</div>
+          <div style="font-size:var(--fs-xl);font-weight:700;" class="mono">5.6%</div>
           <div class="small muted">Handed to fallback</div>
         </div>
       </div>
@@ -329,7 +329,7 @@
     <rect x="669.0" y="186.2" width="4.0" height="23.8" rx="2" fill="var(--accent)"><title>19 Dec 2026: 4,892 decisions</title></rect>
     <rect x="676.0" y="185.6" width="4.0" height="24.4" rx="2" fill="var(--accent)"><title>20 Dec 2026: 5,031 decisions</title></rect>
     <rect x="683.0" y="184.2" width="4.0" height="25.8" rx="2" fill="var(--accent)"><title>21 Dec 2026: 5,314 decisions</title></rect>
-    <rect x="690.0" y="208.5" width="4.0" height="1.5" rx="2" fill="var(--accent)"><title>22 Dec 2026: 140 decisions</title></rect>
+    <rect x="690.0" y="202.8" width="4.0" height="7.2" rx="2" fill="var(--accent)"><title>22 Dec 2026: 1,475 decisions</title></rect>
   </g>
   <g id="x-axis-labels">
     <text x="69.0" y="228" font-family="'Source Sans 3',sans-serif" font-size="13"  text-anchor="middle" style="fill:var(--muted)">21 Sep</text>
@@ -458,7 +458,7 @@
               <tr><td>19 Dec 2026</td><td>4,892</td></tr>
               <tr><td>20 Dec 2026</td><td>5,031</td></tr>
               <tr><td>21 Dec 2026</td><td>5,314</td></tr>
-              <tr><td>22 Dec 2026</td><td>140</td></tr>
+              <tr><td>22 Dec 2026</td><td>1,475</td></tr>
             </tbody>
           </table>
         </div>
@@ -476,10 +476,10 @@
           </thead>
           <tbody>
             <tr><td>Median answer time (p50)</td><td class="mono">299 ms</td></tr>
-            <tr><td>95th percentile (p95)</td><td class="mono">466 ms</td></tr>
+            <tr><td>95th percentile (p95)</td><td class="mono">465 ms</td></tr>
             <tr><td>99th percentile (p99)</td><td class="mono">811 ms</td></tr>
-            <tr><td>Handed to fallback route</td><td class="mono">17638 (5.23%)</td></tr>
-            <tr><td>Score calls / choice calls</td><td class="mono">178,007 / 159,291</td></tr>
+            <tr><td>Handed to fallback route</td><td class="mono">18973 (5.6%)</td></tr>
+            <tr><td>Score calls / choice calls</td><td class="mono">178,674 / 159,959</td></tr>
           </tbody>
         </table>
       </div>
@@ -515,9 +515,9 @@
             <tr><th scope="col">Decision family</th><th scope="col">Decisions</th><th scope="col">Share</th><th scope="col">Previous route</th></tr>
           </thead>
           <tbody>
-            <tr><td>A private work workflow</td><td class="mono">304,778</td><td class="mono">90%</td><td>Chat model call</td></tr>
+            <tr><td>A private work workflow</td><td class="mono">306,112</td><td class="mono">90%</td><td>Chat model call</td></tr>
             <tr><td>Research headline relevance</td><td class="mono">25,891</td><td class="mono">8%</td><td>Chat model call</td></tr>
-            <tr><td>Everything else (memory curation, email category, next action, model tier choice)</td><td class="mono">6,629</td><td class="mono">2.0%</td><td>Chat model call or fixed rule</td></tr>
+            <tr><td>Everything else (memory curation, email category, next action, model tier choice)</td><td class="mono">6,630</td><td class="mono">2.0%</td><td>Chat model call or fixed rule</td></tr>
           </tbody>
         </table>
       </div>
@@ -529,7 +529,7 @@
       <h2>What it costs</h2>
       <p>On a measured sample of 110,387 calls since 7 Oct 2026, the typed decision layer processed 66,667,228 input tokens and 12,279,763 output tokens (78,946,991 total tokens, about 715 tokens per call) and cost $2.8000, an average of about $0.0387 per day.</p>
       <p>Output tokens are free on this service; list price was $0.042 per million input tokens.</p>
-      <p>Earlier verdicts in the log are not metered for tokens. Because I do not record the tokens a chat model would have used for each decision, I do not publish an estimated reduction figure. The measured fact is narrower: 337,298 decisions were handled by this layer instead of calling a chat model.</p>
+      <p>Earlier verdicts in the log are not metered for tokens. Because I do not record the tokens a chat model would have used for each decision, I do not publish an estimated reduction figure. The measured fact is narrower: 338,633 decisions were handled by this layer instead of calling a chat model.</p>
     </section>
 
     <!-- Section 7: Where I never use it -->
@@ -550,7 +550,7 @@
     <section class="section" id="limits" data-ix="reveal">
       <h2>Limits</h2>
       <p>The typed decision model is not free of mistakes. On public classification datasets, a third party measured this model at 76 to 95 depending on the dataset, against 77 to 96 for a large chat model and 88 to 91 for a fine-tuned small classifier. Those benchmarks come from public datasets and are not my data; I treat them as an external reference, not a result on my workflows.</p>
-      <p>In my own use, 5.23% of calls returned no usable answer and went to the backup route. It answers only the narrow, typed questions I configure; it cannot reason through anything open-ended or explain why it reached a decision.</p>
+      <p>In my own use, 5.6% of calls returned no usable answer and went to the backup route. It answers only the narrow, typed questions I configure; it cannot reason through anything open-ended or explain why it reached a decision.</p>
       <p>The current service runs on limited credit, so I am testing a free and local typed decision model to take over the same role. This page describes an architectural role rather than a permanent vendor.</p>
       <p>Decisions that matter stay deterministic or come to me because a cheap wrong answer that cannot be undone is not cheap.</p>
 
